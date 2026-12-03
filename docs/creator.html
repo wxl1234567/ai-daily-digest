@@ -36,6 +36,54 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-04">AI 每日简报 · 2026-12-04 周五</span>
+    <button class="cbtn" data-copy="t-2026-12-04">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-04.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-04.mp3" download="2026-12-04.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-04">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-04">AI 每日简报 · 2026-12-04 周五
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· OpenAI 因数据中心能耗面临联合国人权投诉：投诉指控 OpenAI 未采取足够措施遏制高能耗 AI 数据中心对气候的影响，估算其 2030 年排放或相当于一个中等国家。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
+· Mistral 将 Transformer 架构用于车辆碰撞物理仿真（Crashtral）：基于 4 万+ 碰撞仿真训练，数秒内完成正面碰撞形变预测，呈现类语言模型的 scaling law，权重将于 2027 年 1 月起在 Hugging Face 开放。
+  来源：https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/
+
+🧠 强化学习前沿 (RL for Energy)
+· Ai2 发布 MolmoWeb 2 开源视觉 Web Agent（RL 训练）：4B/9B/27B 三档，基于 Qwen3.5，27B 在 WebVoyager 达 94.2%，全程用强化学习训练。
+  来源：https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/
+· 生成式推荐报告 2026：语义 ID、RL 与单模型 Serving：梳理 12 家公司 24 个系统，快手、腾讯、Pinterest 已将级联阶段折叠为单模型上线，Yandex SONA 在 A/B 中活跃用户 +4.53%。
+  来源：https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/
+
+📐 AI4PDE 最新进展
+· Particle Forcing：引导时空布局的物理感知视频生成：以三维空间信息作为控制条件，协调主体运动与场景几何/可见性，解决 2D 视觉条件的固有歧义。
+  来源：https://huggingface.co/papers/2611.37479
+
+🔧 凸优化与能源系统
+· AWS 用形式逻辑约束 AI Agent 行为（Greenlight）：将开发者自然语言规则转为数学上可验证的策略，使 agent 无法违反，替代传统概率性 LLM 行为约束。
+  来源：https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
+
+💻 开源项目与代码
+· NVIDIA 开源 Kumo Engine：在关系数据库上训练 GNN：Apache 2.0 的 Python+Rust 引擎，将关系表转为磁盘图，从 NVMe 采样时间正确的邻域，支持十亿行级企业数据训练 GNN。
+  来源：https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/
+· Prior Labs 发布 TabPFN-4：单次前向用 1000 万行作上下文：表格基础模型，API 已上线，开放权重计划 2027 年发布。
+  来源：https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/
+· jingyaogong/minimind：2 小时从零训练 64M 大模型：极简 LLM 训练教学项目，GitHub 日增 512 star。
+  来源：https://github.com/jingyaogong/minimind
+
+💡 今日观察
+今天最值得能源交叉研究者注意的是两条“方法迁移”信号：Mistral 的 Crashtral 证明 Transformer 在物理仿真上呈现 scaling law，为 AI4PDE 替代有限元提供了强证据；NVIDIA Kumo Engine 则把 GNN 训练直接架在企业关系数据库上，与电网拓扑数据形态高度契合。此外，OpenAI 数据中心排放被提交联合国人权投诉，意味着 AI 算力能耗正从工程问题升级为气候治理问题，能源系统负荷与碳核算建模将获得更多关注。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-03">AI 每日简报 · 2026-12-03 周四</span>
     <button class="cbtn" data-copy="t-2026-12-03">📋 复制标题</button>
   </div>
@@ -704,53 +752,6 @@
 
 💡 今日观察
 今天最值得注意的信号是&quot;数据中心用电—碳排放&quot;研究进入 Nature 子刊，AI 基础设施自身的能源足迹正成为可量化的研究对象，这为 AI4Energy 提供了&quot;AI 反哺能源建模&quot;的新闭环场景。与此同时，RL 微调小模型（Qwen3.8 LoRA）与多智能体 Swarm 搜索的进展，提示能源多区域协同调度可借鉴&quot;小模型 + RL + 多智能体&quot;的低成本路线。PDE 侧则聚焦于生成模型训练目标与解码效率，对物理场代理建模的工程化落地有直接意义。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-18">AI 每日简报 · 2026-11-18 周三</span>
-    <button class="cbtn" data-copy="t-2026-11-18">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-18.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-18.mp3" download="2026-11-18.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-18">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-18">AI 每日简报 · 2026-11-18 周三
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· 英国电力系统输电扩容与储能规划的随机优化框架：该论文构建了多年期随机规划框架，协调输电扩容与储能投资，覆盖至2050年的多种能源转型路径不确定性。
-  来源：https://arxiv.org/abs/2611.22711v1
-· DeepMind 开放 AI 气象模型基础数据集：Google DeepMind 公开其 AI 天气模型背后的基础降水与地球静止卫星数据集，用于清晰观测地球。
-  来源：https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/
-· 港口拥堵与碳减排下的航线多目标优化（NSGA-II）：研究提出联合考虑时间、运输与碳排放成本的多目标航线优化框架，在拥堵依赖的广义成本函数下求解。
-  来源：https://arxiv.org/abs/2611.22705v1
-
-🧠 强化学习前沿 (RL for Energy)
-· 基于强化学习导航 SMEFT 算符空间：论文将粒子物理中 SMEFT 算符空间的组合爆炸式探索建模为强化学习问题，以高效搜索高维算符组合。
-  来源：https://huggingface.co/papers/2611.21439
-· CrossRPO：跨输入相对策略优化训练超高分辨率视觉智能体：提出基于对比集的强化学习训练方法，纠正视觉智能体“凭常识作答而非读证据”的问题。
-  来源：https://huggingface.co/papers/2611.21605
-
-📐 AI4PDE 最新进展
-· 退化 Schrödinger 方程的能观性与区域形状设计：研究单位正方形上一类二维退化 Schrödinger 方程的边界能观性，通过截断参数处理缺乏全局 H² 正则性的困难。
-  来源：https://arxiv.org/abs/2611.22698v1
-
-🔧 凸优化与能源系统
-· （本日无严格匹配凸优化与能源系统交叉的高质量新增内容，故省略）
-
-💻 开源项目与代码
-· google-research/paper-orchestra：Google Research 开源的多智能体自动化 AI 研究论文写作框架。
-  来源：https://github.com/google-research/paper-orchestra
-· jingyaogong/minimind：2 小时从零训练 64M 参数小型 LLM 的教学项目。
-  来源：https://github.com/jingyaogong/minimind
-
-💡 今日观察
-今天与能源直接相关的高质量信号集中在“规划与预测的数据/建模底座”：英国输电-储能随机规划框架与 DeepMind 开放气象数据集，分别补强了不确定性规划与新能源预测的数据基础。RL 方向暂无能源调度直接成果，但高维组合搜索与对比集奖励设计值得迁移到机组组合与巡检智能体。AI4PDE 侧以理论性退化方程工作为主，尚未见到能源流体/热传导的深度学习求解新作，建议持续跟踪。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
