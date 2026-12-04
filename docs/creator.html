@@ -49,35 +49,39 @@
 🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
 
 ⚡ AI4Energy 核心论文与新闻
-· OpenAI 因数据中心能耗面临联合国人权投诉：投诉指控 OpenAI 未采取足够措施遏制高能耗 AI 数据中心对气候的影响，估算其 2030 年排放或相当于一个中等国家。
+· OpenAI 因 AI 数据中心能耗面临联合国人权投诉：投诉指控 OpenAI 未能遏制其高耗能数据中心对气候造成的人权损害，并估算其 2030 年排放量或相当于一个中等国家。
   来源：https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
-· Mistral 将 Transformer 架构用于车辆碰撞物理仿真（Crashtral）：基于 4 万+ 碰撞仿真训练，数秒内完成正面碰撞形变预测，呈现类语言模型的 scaling law，权重将于 2027 年 1 月起在 Hugging Face 开放。
-  来源：https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/
+· ControlEarth：面向地球观测的可控超高分辨率图像生成：提出直接生成 4096×4096 遥感影像的可控合成框架，解决辐射真实性与长程空间上下文问题。
+  来源：https://arxiv.org/abs/2612.06315v1
 
 🧠 强化学习前沿 (RL for Energy)
-· Ai2 发布 MolmoWeb 2 开源视觉 Web Agent（RL 训练）：4B/9B/27B 三档，基于 Qwen3.5，27B 在 WebVoyager 达 94.2%，全程用强化学习训练。
+· Ai2 发布 MolmoWeb 2：用强化学习训练的开放视觉网页智能体：基于 Qwen3.5 的 4B/9B/27B 系列，27B 在 WebVoyager 达 94.2%，训练采用 RL。
   来源：https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/
-· 生成式推荐报告 2026：语义 ID、RL 与单模型 Serving：梳理 12 家公司 24 个系统，快手、腾讯、Pinterest 已将级联阶段折叠为单模型上线，Yandex SONA 在 A/B 中活跃用户 +4.53%。
+· CodingDINO：用智能体强化学习将视觉输入表征为代码：通过 agentic RL 把图像/视频重构为可执行程序，形成 LLM 可直接推理编辑的组合表征。
+  来源：https://huggingface.co/papers/2611.40817
+· 生成式推荐报告 2026：语义 ID、强化学习与单模型服务全景：梳理 12 家公司 24 个系统，快手、腾讯、Pinterest 已将级联阶段合并为单模型上线，Yandex SONA 线上 A/B 提升活跃用户 4.53%。
   来源：https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/
 
 📐 AI4PDE 最新进展
-· Particle Forcing：引导时空布局的物理感知视频生成：以三维空间信息作为控制条件，协调主体运动与场景几何/可见性，解决 2D 视觉条件的固有歧义。
-  来源：https://huggingface.co/papers/2611.37479
+· Mistral 将语言模型架构用于车辆碰撞物理仿真：新模型 Crashtral 将前碰变形计算从数小时缩短至数秒，训练于 4 万余次仿真，呈现类语言模型的 scaling law，权重将于 2027 年 1 月开源。
+  来源：https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/
+· ABot-World-0.5：通过规模化获得可靠物理智能：配对 Iris-5B 动作条件视频与 Halo-30B 音视频生成，强调&quot;因果链&quot;完整性，样本从 15 万扩至 120 万显著提升物理一致性。
+  来源：https://huggingface.co/papers/2612.05986
+· PhysGenHOI：物理条件化的手-物交互视频生成：强调视觉合理性不等于物理有效性，生成需与物体物理属性一致的手部动作与响应。
+  来源：https://huggingface.co/papers/2612.02329
 
 🔧 凸优化与能源系统
-· AWS 用形式逻辑约束 AI Agent 行为（Greenlight）：将开发者自然语言规则转为数学上可验证的策略，使 agent 无法违反，替代传统概率性 LLM 行为约束。
+· AWS 推出 Greenlight：用形式逻辑约束 AI 智能体：将开发者自然语言规则转为数学可验证策略，使智能体无法违反，应对 LLM 概率性行为。
   来源：https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
 
 💻 开源项目与代码
-· NVIDIA 开源 Kumo Engine：在关系数据库上训练 GNN：Apache 2.0 的 Python+Rust 引擎，将关系表转为磁盘图，从 NVMe 采样时间正确的邻域，支持十亿行级企业数据训练 GNN。
-  来源：https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/
-· Prior Labs 发布 TabPFN-4：单次前向用 1000 万行作上下文：表格基础模型，API 已上线，开放权重计划 2027 年发布。
-  来源：https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/
-· jingyaogong/minimind：2 小时从零训练 64M 大模型：极简 LLM 训练教学项目，GitHub 日增 512 star。
+· jingyaogong/minimind：两小时从零训练 64M 大模型：轻量级从零训练 LLM 的教学/实验项目，今日 +513 star。
   来源：https://github.com/jingyaogong/minimind
+· openvinotoolkit/openvino：开源 AI 推理优化与部署工具包：面向边缘/异构硬件的推理优化部署工具，今日 +126 star。
+  来源：https://github.com/openvinotoolkit/openvino
 
 💡 今日观察
-今天最值得能源交叉研究者注意的是两条“方法迁移”信号：Mistral 的 Crashtral 证明 Transformer 在物理仿真上呈现 scaling law，为 AI4PDE 替代有限元提供了强证据；NVIDIA Kumo Engine 则把 GNN 训练直接架在企业关系数据库上，与电网拓扑数据形态高度契合。此外，OpenAI 数据中心排放被提交联合国人权投诉，意味着 AI 算力能耗正从工程问题升级为气候治理问题，能源系统负荷与碳核算建模将获得更多关注。
+今天最值得关注的信号是 **Transformer 代理 PDE 求解器开始复现语言模型式的 scaling law**（Crashtral、ABot-World-0.5），这为能源领域的流体/热传导/电磁场仿真提供了可预期的规模化路径。与此同时，AI 数据中心能耗被推上联合国人权投诉议程，算力-能源耦合的外部性正从工程问题升级为治理问题；而 AWS Greenlight 的形式化约束思路，则为高风险能源调度智能体提供了可验证的安全底座。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
