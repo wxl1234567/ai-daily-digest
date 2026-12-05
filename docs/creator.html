@@ -36,6 +36,52 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-05">AI 每日简报 · 2026-12-05 周六</span>
+    <button class="cbtn" data-copy="t-2026-12-05">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-05.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-05.mp3" download="2026-12-05.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-05">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-05">AI 每日简报 · 2026-12-05 周六
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· OpenAI 因高耗能数据中心面临联合国人权投诉：投诉指控 OpenAI 未能充分防范其能源密集型 AI 数据中心对气候变化造成的&quot;人权损害&quot;，并估算其 2030 年排放量或相当于一个中等国家。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
+· 德国可再生能源发电占比创 65.4% 纪录：德国电力结构中可再生能源份额升至历史新高 65.4%，反映高比例新能源并网趋势。
+  来源：https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html
+
+📐 AI4PDE 最新进展
+· Mistral 发布 Crashtral 1.5B 碰撞仿真物理基础模型：一个 1.5B 参数物理基础模型，可预测整车正面碰撞的形变、应力与塑性应变，微调所需仿真次数比从零训练少 6.8–27 倍，权重将于 1 月在 Hugging Face 开放。
+  来源：https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/
+· IPE：从视频反演物理引擎：提出前馈网络 IPE，无需逐场景拟合仿真器，直接从真实视频恢复像素对齐的运动控制物理属性稠密图，通过共享隐空间的贝叶斯融合进行估计。
+  来源：https://huggingface.co/papers/2612.06280
+
+🧠 强化学习前沿 (RL for Energy)
+· TMin：用学术算力后训练终端 Agent 并研究奖励黑客：提出高效 RL 后训练方案，使终端 Agent 的奖励黑客（reward hacking）研究可在学术级算力上开展，摆脱对数千环境与大规模数据中心的依赖。
+  来源：https://huggingface.co/papers/2612.04874
+· NetHack+：可配置长程决策 Agent 环境：升级版游戏引擎提供 17 种难度设置、吞吐量为 NLE 的 2.1 倍，并集成 Gym 与 PettingZoo，面向长程 RL/模仿学习/LLM Agent 研究。
+  来源：https://huggingface.co/papers/2612.06161
+· Ai2 发布 MolmoWeb 2 视觉网页 Agent（RL 训练）：基于 Qwen3.5 的 4B/9B/27B 开源视觉网页 Agent，27B 在 WebVoyager 达 94.2%、Online-Mind2Web 达 75.3%，采用强化学习训练。
+  来源：https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/
+
+💻 开源项目与代码
+· NVIDIA 开源 Kumo Engine 在关系数据库上训练 GNN：Apache 2.0 的 Python/Rust 引擎，将关系表转为磁盘图，从 NVMe 采样时间正确的邻域，可在十亿行企业数据上训练 GNN。
+  来源：https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/
+· Datasette 1.0a47 及 datasette-graphql 3.1a0 发布：新增多对一关系展示、列拖拽排序等功能；GraphQL 插件支持以登录身份运行查询并升级 GraphiQL。
+  来源：https://simonwillison.net/2026/Dec/2/datasette/
+
+💡 今日观察
+今日与能源直接相关的高质量信号偏少，最值得关注的是 Mistral Crashtral 所代表的&quot;物理基础模型&quot;路线——用少量仿真微调即可泛化到 PDE 代理建模，这一范式对热传导、流体等能源场景具有直接迁移价值。同时，OpenAI 数据中心排放遭联合国投诉，提示 AI 算力能耗与碳核算正从技术问题上升为监管议题，值得 AI4Energy 研究者提前布局能耗-碳-调度耦合建模。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-04">AI 每日简报 · 2026-12-04 周五</span>
     <button class="cbtn" data-copy="t-2026-12-04">📋 复制标题</button>
   </div>
@@ -706,56 +752,6 @@
 
 💡 今日观察
 今天与能源交叉方向最直接的信号来自 arXiv：LLM 自动生成 HVAC 数字孪生的&quot;可验证性&quot;问题被正式提出，说明 AI4Energy 正从&quot;能生成&quot;走向&quot;可证伪&quot;，这对能源数字孪生的工程落地是必要一步。同时，Koopman 提升 + 同态加密控制的组合，为隐私敏感场景（如第三方云托管的电网 MPC）提供了理论与算法雏形。RL 侧则聚焦于降低多专家整合成本与智能体安全，二者都与未来多能源场景的规模化调度直接相关。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-19">AI 每日简报 · 2026-11-19 周四</span>
-    <button class="cbtn" data-copy="t-2026-11-19">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-19.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-19.mp3" download="2026-11-19.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-19">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-19">AI 每日简报 · 2026-11-19 周四
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· 美国最大数据中心过半电力来自天然气与煤炭：哈佛大学发表于 Nature Sustainability 的研究显示，美国 403 个超大规模数据中心在 2024 年 5 月至 2025 年 4 月间排放约 2570 万吨 CO2，超过丹麦全国排放量，且规划中还有 2000 个新设施。
-  来源：https://the-decoder.com/more-than-half-the-electricity-feeding-americas-largest-data-centers-comes-from-gas-and-coal/
-
-🧠 强化学习前沿 (RL for Energy)
-· Qwen3.8-27B-pi-adapted LoRA 适配器将编码成功率从 39% 提升至 65%：Hugging Face 发布 Apache-2.0 许可的 LoRA 适配器，使用强化学习针对 pi 编码智能体训练，SWE-bench Pro hard-51 pass@1 从 39.2% 升至 64.7%，Terminal-Bench 2.1 从 39.5% 升至 55.8%。
-  来源：https://www.marktechpost.com/2026/11/18/hugging-face-qwen3-8-27b-pi-adapted-lora/
-· SID AI 发布 SID-2 智能体搜索模型，Swarm 模式达 0.720 NDCG：SID-2 用强化学习训练，单智能体 3.11 秒达 0.585 NDCG，12 智能体 Swarm 达 0.720 NDCG，超过 GPT-6 Astra。
-  来源：https://www.marktechpost.com/2026/11/17/sid-ai-sid-2-agentic-search-swarm/
-
-📐 AI4PDE 最新进展
-· AnisoFlow：学习各向异性预测目标用于流模型：提出各向异性流模型（AnisoFlow），用完全可学习的预测目标替代固定目标（速度/噪声/干净数据），在联合学习基下为每个方向分配独立非负权重，通过闭式映射恢复。
-  来源：https://huggingface.co/papers/2611.17767
-· 无需解码器解码：扩散 Transformer 直接像素预测：提出 DWD 方法，让微调后的扩散 Transformer 通过线性头直接输出像素，将去噪头与像素预测头角色分离，去除潜空间扩散对解码器的依赖。
-  来源：https://huggingface.co/papers/2611.22287
-· 仿真器误设定下的过度自信：SPEED+ 仿真到现实基准的方向鲁棒性：针对轨道视觉导航系统几乎只能依赖合成图像训练的问题，研究仿真器辐射度误差导致的过度自信，在 SPEED+ 基准上提出方向鲁棒性方法。
-  来源：https://huggingface.co/papers/2611.20321
-
-🔧 凸优化与能源系统
-· CONGA：编译高斯纤维几何用于结构化贝叶斯推断：针对结构化贝叶斯模型中大潜变量块在给定少量参数下呈高斯条件分布的结构，构造精确仿射映射（对称 Brenier 与三角 Knothe-Rosenblatt 映射）分离标准正态块与非高斯核心，用于后验推断传输。
-  来源：https://huggingface.co/papers/2611.20995
-
-💻 开源项目与代码
-· google-research/paper-orchestra：多智能体框架用于自动化 AI 研究论文写作，今日 +1,524 star。
-  来源：https://github.com/google-research/paper-orchestra
-· NVIDIA/SkillEvaluator：多层框架评估 AI 智能体技能与插件，含质量门控、语义重叠检测、合成评估数据集生成与实时智能体行为评估，今日 +312 star。
-  来源：https://github.com/NVIDIA/SkillEvaluator
-· HKUDS/CLI-Anything：让所有软件成为智能体原生可调用，配套 CLI-Hub，今日 +389 star。
-  来源：https://github.com/HKUDS/CLI-Anything
-
-💡 今日观察
-今天最值得注意的信号是&quot;数据中心用电—碳排放&quot;研究进入 Nature 子刊，AI 基础设施自身的能源足迹正成为可量化的研究对象，这为 AI4Energy 提供了&quot;AI 反哺能源建模&quot;的新闭环场景。与此同时，RL 微调小模型（Qwen3.8 LoRA）与多智能体 Swarm 搜索的进展，提示能源多区域协同调度可借鉴&quot;小模型 + RL + 多智能体&quot;的低成本路线。PDE 侧则聚焦于生成模型训练目标与解码效率，对物理场代理建模的工程化落地有直接意义。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
