@@ -36,6 +36,50 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-06">AI 每日简报 · 2026-12-06 周日</span>
+    <button class="cbtn" data-copy="t-2026-12-06">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-06.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-06.mp3" download="2026-12-06.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-06">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-06">AI 每日简报 · 2026-12-06 周日
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· OpenAI 因 AI 数据中心能耗问题被提交联合国人权理事会气候投诉：投诉指控 OpenAI 未能采取足够措施缓解高能耗 AI 数据中心对气候变化造成的“人权损害”。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
+
+🧠 强化学习前沿 (RL for Energy)
+· TMin：高效后训练终端智能体，使学术算力也能研究 Reward Hacking：提出低成本 RL 后训练方案，将环境需求从数千个降至可在学术级算力下复现，用于系统研究奖励黑客行为。
+  来源：https://huggingface.co/papers/2612.04874
+· Ai2 发布 MolmoWeb 2：用强化学习训练的开源视觉 Web 智能体：4B/9B/27B 三档模型，27B 在 WebVoyager 达 94.2%，全部基于 RL 训练。
+  来源：https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/
+· NetHack+：面向长程智能体研究的可配置环境：升级版游戏引擎提供 17 种难度设置、吞吐量为 NLE 的 2.1 倍，并集成 Gym 与 PettingZoo 接口。
+  来源：https://huggingface.co/papers/2612.06161
+
+📐 AI4PDE 最新进展
+· Mistral AI 发布 Crashtral：1.5B 碰撞仿真基础模型：预测整车正面碰撞的形变、应力与塑性应变，微调所需仿真次数比从头训练少 6.8–27 倍，明年 1 月开放权重。
+  来源：https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/
+· IPE：面向视频的逆物理引擎：前馈网络直接从真实视频恢复像素对齐的运动控制物理属性稠密图，无需逐场景拟合仿真器，采用贝叶斯融合估计。
+  来源：https://huggingface.co/papers/2612.06280
+
+💻 开源项目与代码
+· Google DeepMind 开源 formal-papers：AI 校验的 Lean 4 数学与 CS 形式化集合：配套发布近 28,000 篇论文的 AI 生成 Lean 形式化，全部经 AI 校验。
+  来源：https://github.com/google-deepmind/formal-papers / https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/
+· NVIDIA 开源 Kumo Engine：在关系数据库上训练 GNN：Apache 2.0 的 Python/Rust 引擎，将关系表转为磁盘图，从 NVMe 采样时间正确的邻域，支持十亿行级企业数据训练 GNN。
+  来源：https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/
+
+💡 今日观察
+今日资讯中 AI4Energy 直接相关内容稀少，唯一强信号是 OpenAI 因数据中心能耗被提交联合国人权投诉——AI 算力的能源外部性正从工程问题升级为法律与政策约束，这将反过来催生数据中心负荷预测、碳感知调度与能耗核算的研究需求。方法层面，Crashtral 的“物理仿真基础模型+少样本微调”与 IPE 的“无仿真器物理反演”构成 AI4PDE 两条互补路线，值得能源领域流体/传热/结构仿真研究者重点跟进；RL 侧 TMin 的低成本训练配方对学术算力下的能源调度智能体研究具有直接可复现价值。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-05">AI 每日简报 · 2026-12-05 周六</span>
     <button class="cbtn" data-copy="t-2026-12-05">📋 复制标题</button>
   </div>
@@ -712,46 +756,6 @@
 
 💡 今日观察
 今日 AI4Energy 直接相关的高质量内容偏少，信号主要集中在“AI 智能体直接操作物理系统”（光学神经网络原位训练、聚变能源创业），提示 AI4Energy 正从“预测/调度”向“物理器件闭环控制”延伸。同时，纯 RL 后训练与多智能体协同的高效范式（DaisyRose、SID-2 Swarm）值得关注其在多微网协同调度中的迁移潜力；凸优化侧则以互补性建模教程为代表，与电力市场均衡、OPF 的数学结构高度同源。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-20">AI 每日简报 · 2026-11-20 周五</span>
-    <button class="cbtn" data-copy="t-2026-11-20">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-20.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-20.mp3" download="2026-11-20.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-20">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-20">AI 每日简报 · 2026-11-20 周五
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· 基于物理的 HVAC 数字孪生拓扑规范的四级可执行验证协议：研究提出一套四级可执行验证协议，用于评估 LLM 生成的 HVAC 数字孪生物理拓扑规范，能够拒绝&quot;仿真收敛但物理错误&quot;的模型。
-  来源：https://arxiv.org/abs/2611.25471v1
-· 分布式可再生资源分配的精确集中最优性：提出 DRRA 框架，针对多智能体网络中资源可用量内生依赖于上一轮效用生成的情形，设计全分布式两阶段内-外动力学实现原始-对偶分配与资源再生。
-  来源：https://arxiv.org/abs/2611.25490v1
-
-🧠 强化学习前沿 (RL for Energy)
-· Replay, Don't Resample：长时程 RL 专家的离策略整合：论文指出多教师在线策略蒸馏（MOPD）整合成本高昂，主张复用 RL 专家已产生的带采样概率的 rollout 进行离策略整合，避免重复采样与环境漂移。
-  来源：https://huggingface.co/papers/2611.24059
-· PIPETTE：面向鲁棒 LLM 智能体的提示注入紫队测试：利用 RL 自动生成高攻击成功率的间接提示注入攻击，用于在对抗训练前加固智能体。
-  来源：https://huggingface.co/papers/2611.24362
-
-📐 AI4PDE 最新进展
-· Koopman 提升用于非线性系统的线性加密控制：LQR 与 MPC 应用：提出 HEK-Control，通过 Koopman 提升将非线性被控对象映射到加密线性计算，使同态加密下的线性控制器（LQR/MPC）可应用于非线性系统。
-  来源：https://arxiv.org/abs/2611.25494v1
-
-💻 开源项目与代码
-· openvinotoolkit/openvino：OpenVINO 开源工具包，用于优化和部署 AI 推理，今日 +246 star。
-  来源：https://github.com/openvinotoolkit/openvino
-
-💡 今日观察
-今天与能源交叉方向最直接的信号来自 arXiv：LLM 自动生成 HVAC 数字孪生的&quot;可验证性&quot;问题被正式提出，说明 AI4Energy 正从&quot;能生成&quot;走向&quot;可证伪&quot;，这对能源数字孪生的工程落地是必要一步。同时，Koopman 提升 + 同态加密控制的组合，为隐私敏感场景（如第三方云托管的电网 MPC）提供了理论与算法雏形。RL 侧则聚焦于降低多专家整合成本与智能体安全，二者都与未来多能源场景的规模化调度直接相关。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
