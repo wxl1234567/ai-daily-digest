@@ -36,6 +36,58 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-11">AI 每日简报 · 2026-12-11 周五</span>
+    <button class="cbtn" data-copy="t-2026-12-11">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-11.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-11.mp3" download="2026-12-11.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-11">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-11">AI 每日简报 · 2026-12-11 周五
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· Mazda 与 OpenAI 用 Astra 重构汽车设计流程：Mazda 与 OpenAI 合作，把 AI agent 引入汽车设计，用仿真测试碰撞部件、优化空气动力学。
+  来源：https://openai.com/index/mazda-openai-automotive-design-astra
+· OpenAI 披露&quot;重度用户&quot;推高水耗与能耗：新报告量化了单次查询的资源成本，但 OpenAI 仍未披露整体水耗与能耗。
+  来源：https://www.wired.com/story/openai-power-users-water-and-energy-use/
+· Aurora 数据中心演示&quot;电网友好&quot;运行模式：这座 96MW 设施计划于 2027 年初投运，会在收到电网承压信号时自动降低算力负载，而不是切换到备用电源。
+  来源：https://spectrum.ieee.org/aurora-energy-flexible-data-center
+
+🧠 强化学习前沿 (RL for Energy)
+· Imago：用在线 RL 后训练解锁组合式文生图：提出面向组合式 T2I 生成的在线 RL 后训练方案，系统审计了奖励、评估与 rollout 采样设计。
+  来源：https://huggingface.co/papers/2612.16496
+· FlowRDM：把流模型后训练建模为表示分布匹配：在特征空间中将样本匹配到奖励加权分布，无需奖励梯度即可用高奖励样本引导更新，并在具身控制中验证。
+  来源：https://huggingface.co/papers/2612.16508
+
+📐 AI4PDE 最新进展
+· Sakana AI AutoSim 将物理数据转为可执行仿真代码：开源框架让编码 agent 从数据写出可读的物理仿真器，在 20 个数据集中的 9 个上取得最低末步误差，优于 ShinkaEvolve 与 DISCO。
+  来源：https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/
+· SoPhy：通过自蒸馏生成物理合理的视频：利用生成模型自身的稀疏关键帧条件提升运动物理合理性，无需外部理解模型。
+  来源：https://arxiv.org/abs/2612.17344v1
+· RhoVER：用等变表示学习电子密度：用机器学习快速预测分子电子密度，并系统评估其复现实验可观测量与向大系统泛化的能力。
+  来源：https://arxiv.org/abs/2612.17340v1
+
+🔧 凸优化与能源系统
+· Lean 4 中机器验证的计算群论算法：形式化了 Schreier-Sims 稳定链、BSGS 筛选与回溯有序划分等可执行代数算法。
+  来源：https://huggingface.co/papers/2609.38492
+
+💻 开源项目与代码
+· MiniMax 开源 MFlashKV：SSD 上的 KV Cache 引擎达到 HBM 速度：GPU 驱动的 NVMe 引擎从 SSD 服务稀疏注意力 KV cache，在 agent 轨迹上匹配全 HBM 吞吐并扩展至 53.8K tokens/s。
+  来源：https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/
+· KTransformers-FineTune：异构 MoE 微调系统：用 CPU-GPU 协同计算替代 offload，结合布局感知内存引擎与抗偏斜调度，支持万亿参数 MoE 本地微调。
+  来源：https://huggingface.co/papers/2612.13730
+
+💡 今日观察
+今日与能源直接相关的高质量信号集中在&quot;算力—电力&quot;耦合：Aurora 的电网响应型数据中心与 OpenAI 能耗披露，共同指向 AI 基础设施正成为电力系统需求侧的重要变量，值得从需求响应与负荷预测角度建模。方法论层面，AutoSim 的&quot;数据驱动自动生成物理仿真器&quot;与 FlowRDM 的无梯度奖励优化，为能源领域的 PDE 代理建模与调度策略优化提供了可迁移的新范式。RL 方向当日缺乏能源场景的直接应用，建议持续跟踪 arXiv 与能源顶刊的交叉投稿。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-10">AI 每日简报 · 2026-12-10 周四</span>
     <button class="cbtn" data-copy="t-2026-12-10">📋 复制标题</button>
   </div>
@@ -702,56 +754,6 @@
 
 💡 今日观察
 今日与 AI4Energy 直接相关的信号偏弱，但两条方法论线索值得追踪：MIT 用&quot;刻意非真实&quot;情景增强气候 emulator 鲁棒性，提示能源预测模型可用对抗式情景生成替代昂贵多轮训练；DeepMind 的 agent+形式化验证范式则为聚变 PDE 求解器与控制器设计提供了可验证的自动化搜索路径。RL 侧 Laminar 的异步解耦架构，是能源调度离线-在线混合训练值得复用的工程骨架。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-25">AI 每日简报 · 2026-11-25 周三</span>
-    <button class="cbtn" data-copy="t-2026-11-25">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-25.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-25.mp3" download="2026-11-25.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-25">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-25">AI 每日简报 · 2026-11-25 周三
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· AI 数据中心用电激增冲击 COP31 气候谈判：联合国气候大会 COP31 在土耳其安塔利亚闭幕，AI 数据中心带来的电力需求激增成为谈判焦点，与全球电气化进程形成张力。
-  来源：https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit
-· DeepMind 用智能体与形式化验证加速聚变量子算法：Google DeepMind 通过智能体团队结合形式化验证，改进面向聚变与化学的量子算法。
-  来源：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
-· 原型条件化的可解释天气预报适配：论文提出基于原型的可解释适配方法，区分局部天气状态及其时序演变，降低神经预报器对演变不同区域的误判。
-  来源：https://huggingface.co/papers/2611.25848
-
-🧠 强化学习前沿 (RL for Energy)
-· ACAP：异步编码智能体实现高效机器人控制：将单个机器人组织为持久智能体团队，各成员负责可配置控制组（如机械臂+夹爪、躯干+底盘），实现异步推理与执行。
-  来源：https://huggingface.co/papers/2611.31205
-· GlanceNav：流式记忆与反事实回溯的视觉语言导航：每帧只编码一次、恒定单步开销，并通过反事实回溯从错误中学习，克服长历史记忆瓶颈。
-  来源：https://huggingface.co/papers/2611.30900
-
-📐 AI4PDE 最新进展
-· PhyCoVE：跨材料动力学的物理反事实视频编辑基准：构建 533 个案例，覆盖弹性形变、流体流动及刚-弹-流耦合交互，评估模型对物理场景演化的反事实预测能力。
-  来源：https://huggingface.co/papers/2611.29184
-· FocusAnchor：将深度基础先验锚定到对焦线索的零样本度量深度：用循环模型反复对齐冻结基础模型的相对深度先验与当前估计，将纹理区恢复的度量尺度传播至弱对焦区。
-  来源：https://arxiv.org/abs/2611.32970v1
-
-🔧 凸优化与能源系统
-· 面向 L4 自动驾驶的 ODD 安全约束系统工程框架：提出基于运行设计域（ODD）的安全约束系统工程方法，在传感/计算/通信/电源/执行失效下保持关键功能，并理性化架构复杂度与生命周期成本。
-  来源：https://arxiv.org/abs/2611.32960v1
-
-💻 开源项目与代码
-· minimind：两小时从零训练 64M 大模型：提供完整流程，两小时内从 0 训练出 64M 参数 LLM，适合快速实验与教学。
-  来源：https://github.com/jingyaogong/minimind
-· firecrawl：为智能体提供知识基础设施：通过单一 API 搜索、抓取并接入 550+ 数据源，让智能体更智能。
-  来源：https://github.com/firecrawl/firecrawl
-
-💡 今日观察
-今天最值得能源交叉研究者关注的信号是：AI 数据中心的电力负荷已成为气候谈判级别的系统性议题，能源系统规划必须把 AI 负荷作为新型不确定性来源纳入建模。与此同时，DeepMind 用智能体+形式化验证攻坚聚变算法，以及物理反事实视频基准 PhyCoVE 的出现，显示 AI 正从&quot;预测&quot;走向&quot;物理仿真与验证&quot;，这对 AI4PDE 与聚变/流体建模是明确利好。RL 侧的多智能体异步控制与流式记忆方法，值得迁移到储能与微网的在线调度。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
