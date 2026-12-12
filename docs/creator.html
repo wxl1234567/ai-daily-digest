@@ -36,6 +36,48 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-12">AI 每日简报 · 2026-12-12 周六</span>
+    <button class="cbtn" data-copy="t-2026-12-12">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-12.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-12.mp3" download="2026-12-12.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-12">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-12">AI 每日简报 · 2026-12-12 周六
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· Google DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网阻塞：两套工具帮助电网运营商在毫秒级时间内缓解输电阻塞，属于 AI 直接介入电网运行控制的重要落地。
+  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+· IEEE Spectrum 报道 96MW 数据中心以“柔性负载”响应电网信号：该数据中心在电网承压时通过减速、暂停、延迟计算任务来降低用电，而非切换备用电源，2027 年初投运。
+  来源：https://spectrum.ieee.org/aurora-energy-flexible-data-center
+· OpenAI 首次披露用电数据：单次请求 0.33 Wh，重度用户拉高均值至 2.9 Wh：首次给出按用户分层的推理能耗分布，揭示少数重度用户驱动了主要资源负载。
+  来源：https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/
+· 爱尔兰电价居欧洲最高，专家归因于数据中心：报道指出数据中心扩张是推高爱尔兰居民电价的主要因素，反映算力负荷对电力市场的结构性影响。
+  来源：https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres
+· Karman 获 3.2 亿美元融资，10MW 热泵单元替代五台传统冷水机组：受 SpaceX 启发的热泵创业公司称其 HPU 可搬运 10 兆瓦热量，功耗降低 10%。
+  来源：https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+
+📐 AI4PDE 最新进展
+· Sakana AI 开源 AutoSim：编码 Agent 从物理数据自动写出可执行仿真器：框架让编码 Agent 根据数据生成可读的物理仿真代码，在 20 个数据集中的 9 个上取得最低末步误差，优于 ShinkaEvolve 与 DISCO。
+  来源：https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/
+· RhoVER：等变表示学习电子密度，面向量子信息建模：用机器学习快速预测分子电子密度，并系统评估其对实验可观测量与大系统的泛化能力。
+  来源：https://arxiv.org/abs/2612.17340v1
+
+💻 开源项目与代码
+· AMD Moat：用 AI Agent 将 100 个 CUDA 项目移植到 ROCm：AMD 官方博客介绍以 Agent 自动化完成大规模 CUDA→ROCm 代码迁移，对异构算力上的能源仿真/训练部署有直接参考价值。
+  来源：https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html
+
+💡 今日观察
+今日最明确的信号来自电网侧：DeepMind 的 CANOS 系列把 AI 直接嵌入阻塞调度闭环，而 96MW 柔性数据中心与 OpenAI 的分层能耗数据共同指向“算力负荷作为可调度资源”这一交叉命题。对 AI4Energy 研究者而言，数据中心负荷建模 + 需求响应调度正成为兼具数据可得性与工程紧迫性的高价值方向；同时 AutoSim 提示“Agent 自动生成物理仿真器”可能重塑 PDE 代理建模的工作流。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-11">AI 每日简报 · 2026-12-11 周五</span>
     <button class="cbtn" data-copy="t-2026-12-11">📋 复制标题</button>
   </div>
@@ -710,50 +752,6 @@
 
 💡 今日观察
 今日信号集中在&quot;RL 训练基础设施&quot;与&quot;科学计算算法发现&quot;两条线：DeepMind 用 Agent+形式化验证发现聚变/化学量子算法，标志 AI4Science 正从求解已知方程走向发现新算法，这对能源系统优化算法自动设计有直接启发。同时 SPLICE、Laminar 等长程与异步 RL 框架密集出现，说明稀疏奖励、长程决策的训练瓶颈正被系统性攻克——这正是多阶段储能调度与多智能体能源管理的核心痛点。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-26">AI 每日简报 · 2026-11-26 周四</span>
-    <button class="cbtn" data-copy="t-2026-11-26">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-26.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-26.mp3" download="2026-11-26.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-26">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-26">AI 每日简报 · 2026-11-26 周四
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· MIT 团队：用&quot;不真实&quot;训练数据提升 AI 气候预测可靠性：MIT 研究者提出一种算法，通过生成极端 CO₂/甲烷波动的刻意非真实情景，让 AI 气候模型仅需一次训练即可替代常规 6-8 次训练，并提升鲁棒性。
-  来源：https://the-decoder.com/mit-team-discovers-that-unrealistic-training-data-makes-ai-climate-predictions-more-reliable/
-
-🧠 强化学习前沿 (RL for Energy)
-· 字节跳动 Seed 开源 Laminar 异步 RL 后训练框架：港大与字节 Seed 联合开源 Laminar，将 rollout、训练与权重同步解耦，在 Qwen3-Coder-30B-A3B 上将 SWE-bench Verified 提升至 52.2%。
-  来源：https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/
-· ReFocus：进度引导的自适应练习用于长时程机器人操作 RL：提出进度引导的多轮 RL 框架，在全局与局部 RL 训练间交替，缓解稀疏奖励下长时程操作中瓶颈定位困难的问题。
-  来源：https://huggingface.co/papers/2611.32639
-
-📐 AI4PDE 最新进展
-· DeepMind：用 agent 团队+形式化验证发现更快的量子算法（面向聚变与化学）：DeepMind 结合多智能体协作与形式化验证，改进面向聚变和化学领域的量子算法。
-  来源：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
-
-🔧 凸优化与能源系统
-· Tokenisation 不在 APX 复杂度类中：论文证明除非 P=NP，否则不存在多项式时间算法能找到常数因子内最优的 tokenizer，直接与自底向上 tokenisation 在压缩/单字似然目标下均 APX-hard。
-  来源：https://arxiv.org/abs/2611.34938v1
-
-💻 开源项目与代码
-· HKUDS/CLI-Anything：让所有软件 Agent-Native：港大数据智能实验室开源 CLI-Hub，将任意软件封装为 agent 可调用的 CLI 接口。
-  来源：https://github.com/HKUDS/CLI-Anything
-· jingyaogong/minimind：两小时从零训练 64M 大模型：开源极简 LLM 训练教程与代码，两小时即可从零训出 64M 参数模型。
-  来源：https://github.com/jingyaogong/minimind
-
-💡 今日观察
-今日与 AI4Energy 直接相关的信号偏弱，但两条方法论线索值得追踪：MIT 用&quot;刻意非真实&quot;情景增强气候 emulator 鲁棒性，提示能源预测模型可用对抗式情景生成替代昂贵多轮训练；DeepMind 的 agent+形式化验证范式则为聚变 PDE 求解器与控制器设计提供了可验证的自动化搜索路径。RL 侧 Laminar 的异步解耦架构，是能源调度离线-在线混合训练值得复用的工程骨架。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
