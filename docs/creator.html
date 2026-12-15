@@ -36,6 +36,50 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-15">AI 每日简报 · 2026-12-15 周二</span>
+    <button class="cbtn" data-copy="t-2026-12-15">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-15.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-15.mp3" download="2026-12-15.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-15">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-15">AI 每日简报 · 2026-12-15 周二
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网阻塞：Google DeepMind 推出两款面向电网调度的 AI 工具，可在毫秒级时间内协助电网运营商缓解输电阻塞。
+  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+· Neuralwatt 声称可在不新建电厂的情况下将推理容量翻倍：该公司开发软件，使现有数据中心在不增加电力供应的前提下承载两倍推理负载。
+  来源：https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/
+· Kara 融资 820 万美元，用实验室培育钻石为 AI 芯片散热：芯片散热已成为 AI 基础设施最顽固且昂贵的瓶颈之一，Kara 尝试以钻石材料方案突破。
+  来源：https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
+
+🧠 强化学习前沿 (RL for Energy)
+· SuperSafe：基于约束强化学习的人形机器人全身安全控制：该工作将人形运动跟踪建模为安全约束最优控制问题，通过双层优化联合求解安全跟踪策略与前向不变集作为安全证书。
+  来源：https://arxiv.org/abs/2612.22962v1
+· ArtRL：面向 Agentic RL 的自适应在线任务改写：当训练任务不再提供学习信号时，由编码 Agent 读取 rollout 并改写任务难度，解决长程任务 RL 中的性能平台期问题。
+  来源：https://huggingface.co/papers/2612.21970
+· SENS：通过 OPD 实现需求驱动的 LLM 自进化：利用 RL 后模型副本的 token 级 KL 散度暴露能力缺口，合成针对性问题并通过 on-policy distillation 与 RL 迭代自进化。
+  来源：https://huggingface.co/papers/2612.20551
+
+🔧 凸优化与能源系统
+· 区间上凸 Bandit 的极小极大遗憾：该论文确定了允许凸损失在轮次间变化的一维 bandit 问题的代价，极小极大期望遗憾为 $\sqrt{T\log(2T)}$ 量级。
+  来源：https://arxiv.org/abs/2612.22929v1
+
+💻 开源项目与代码
+· Kronos：金融市场语言的基座模型：一个面向金融时序数据的基座模型开源项目，今日 GitHub Trending +321 star。
+  来源：https://github.com/shiyu-coder/Kronos
+
+💡 今日观察
+今天最值得能源交叉研究者关注的信号是 DeepMind 的 CANOS 系列将 AI 直接嵌入电网阻塞管理的毫秒级决策环路，标志着 AI4Energy 从预测类任务向实时控制类任务的实质性跨越。同时，Neuralwatt 与 Kara 分别从软件调度和材料散热两个方向回应 AI 算力能耗瓶颈，提示&quot;AI 自身的能源效率&quot;正成为独立的研究议题。凸 bandit 理论的新进展则为在线能源定价提供了更紧的遗憾界保证，值得理论-oriented 的研究者跟踪。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-14">AI 每日简报 · 2026-12-14 周一</span>
     <button class="cbtn" data-copy="t-2026-12-14">📋 复制标题</button>
   </div>
@@ -688,54 +732,6 @@
 
 💡 今日观察
 今天最值得关注的信号来自时间序列评测方法论：Vernier 指出 forecasting leaderboard 未声明可检测的最小差异，这对负荷与新能源功率预测的模型选型是直接警示——排行榜上的微小领先可能不具统计显著性。同时 DAWIN 这类连续时间神经元原语，为不规则采样的热/流体 PDE 数据提供了替代传统离散算子的新路径。能源领域今日无直接论文，但上述两条方法论进展最可能迁移到 AI4Energy 研究中。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-29">AI 每日简报 · 2026-11-29 周日</span>
-    <button class="cbtn" data-copy="t-2026-11-29">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-29.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-29.mp3" download="2026-11-29.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-29">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-29">AI 每日简报 · 2026-11-29 周日
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· 鸿鹄未来能源：以仿星器为 AI 供给终局能源：鸿鹄未来能源 CEO 江澎在 36氪 WISE 大会分享以仿星器（stellarator）路线为 AI 基础设施提供终极能源的构想。
-  来源：https://www.36kr.com/p/4089044870003074
-· Q.ANT 光子芯片：用光波运行 AI 模型以降低能耗：德国公司 Q.ANT 尝试用光完成最重的计算，以削减 AI 模型推理能耗。
-  来源：https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/
-
-🧠 强化学习前沿 (RL for Energy)
-· CARE-3D：面向具身 3D 场景的证据 grounded 智能体推理强化学习：该工作用 RL 优化智能体获取证据的支持度，而非模仿固定的取证模式，以提升 3D 场景中的空间推理。
-  来源：https://huggingface.co/papers/2611.29969
-· Look Back：基于反事实世界模型的强化学习：该方法通过对已观测轨迹做替代动作变换来预测反事实结果，缓解复杂随机环境中世界模型预测能力不足的问题。
-  来源：https://huggingface.co/papers/2611.29259
-· Single-Database Rewards Are Hackable：反事实执行的可信 text-to-SQL RL：论文指出单库奖励可被&quot;碰巧匹配&quot;的错查询 hack，提出在隐藏的代码生成副本库上做反事实执行奖励。
-  来源：https://huggingface.co/papers/2611.34363
-
-📐 AI4PDE 最新进展
-· DAWIN：阻尼原子波积分神经元，连续时间时空学习的通用原语：该工作提出将空间投影与依赖经过时间的波激励耦合、并以闭式阻尼演化整合进局部复状态的连续时间神经元，可替换 MLP/Transformer/GNN 中的标准层。
-  来源：https://huggingface.co/papers/2611.30025
-· 用智能体与形式化验证寻找更快的量子算法：Google DeepMind 用智能体团队加形式化验证改进面向聚变与化学的量子算法。
-  来源：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
-
-🔧 凸优化与能源系统
-· What a Forecasting Leaderboard Can Establish：零样本时序模型的&quot;分辨率&quot;报告：论文提出 Vernier 工具，从榜单已发布文件计算其可检测的最小差异（分辨率），并报告榜单能区分哪些条目。
-  来源：https://huggingface.co/papers/2611.31619
-
-💻 开源项目与代码
-· openvino：开源 AI 推理优化与部署工具包：OpenVINO 持续更新，用于优化和部署 AI 推理。
-  来源：https://github.com/openvinotoolkit/openvino
-
-💡 今日观察
-今日最值得关注的信号来自预测评测方法论：零样本时序模型的&quot;榜单分辨率&quot;研究直指负荷与新能源功率预测领域长期存在的基准可信度问题，建议能源预测研究者重新审视所用 leaderboard 的统计功效。同时，DAWIN 这类连续时间神经元原语为不规则采样的物理场（热、流、电磁）建模提供了新工具，值得与 Neural Operator 路线做对比实验。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
