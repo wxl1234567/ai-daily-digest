@@ -36,6 +36,56 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-16">AI 每日简报 · 2026-12-16 周三</span>
+    <button class="cbtn" data-copy="t-2026-12-16">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-16.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-16.mp3" download="2026-12-16.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-16">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-16">AI 每日简报 · 2026-12-16 周三
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网拥塞：Google DeepMind 推出两款面向电网调度的工具，可在毫秒级时间内帮助电网运营商缓解输电阻塞问题。
+  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+· NVIDIA Kumo-Labs 发布表格语言预测模型，将表格上下文学习引入 LLM：NVIDIA 推出面向表格数据的语言预测模型，使 LLM 具备对结构化表格数据的上下文学习能力。
+  来源：https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
+· IBM Research 发布 RAD-TFM：构建鲁棒且领域自适应的表格基础模型：IBM 提出面向领域自适应的表格基础模型方法，提升表格模型在分布偏移下的鲁棒性。
+  来源：https://huggingface.co/blog/ibm-research/rad-tfm
+· 地球观测基础模型的语义分割策略再思考：论文指出将 UPerNet 等大型分层解码器直接接在 EO 基础模型骨干上的常规做法并非总是最优，需重新审视下游适配策略。
+  来源：https://huggingface.co/papers/2612.24482
+
+🧠 强化学习前沿 (RL for Energy)
+· 数据驱动的安全关键控制：加性扰动下的安全性、可行性与稳定性：针对未知非线性控制仿射离散时间系统，论文提出带残差补偿滤波的数据驱动一步预测器，构建鲁棒安全关键控制框架。
+  来源：https://arxiv.org/abs/2612.25131v1
+· 灵巧操作的分层策略学习：现状与未来综述：综述梳理了仿真 RL、示教学习、VLA 与世界动作模型（WAM）在五指灵巧手操作中的进展与未来方向。
+  来源：https://huggingface.co/papers/2612.24999
+
+📐 AI4PDE 最新进展
+· AGX Cave：面向自主重型机械与移动机器人的物理学习框架：基于 AGX Dynamics 与 OpenPLX 构建物理仿真与可配置机器人学习环境，支持耦合动力学、接触与材料变形的仿真。
+  来源：https://huggingface.co/papers/2612.15111
+· PokeBot：用手机和一次&quot;戳&quot;生成物理就绪的数字孪生：通过人手施力戳动配合单手机拍摄，恢复摩擦、质量分布等交互物理属性，生成可用于 real2sim2real 操作的仿真资产。
+  来源：https://arxiv.org/abs/2612.25144v1
+
+🔧 凸优化与能源系统
+· Gemini Decision 2：前沿决策模型：Google DeepMind 发布 Gemini Decision 2，定位为前沿决策模型。
+  来源：https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+
+💻 开源项目与代码
+· shiyu-coder/Kronos：金融市场的语言基础模型：开源面向金融时序的 foundation model，将市场价格序列建模为&quot;语言&quot;。
+  来源：https://github.com/shiyu-coder/Kronos
+
+💡 今日观察
+今天最值得能源交叉研究者关注的信号是 Google DeepMind 的 CANOS-PST/CANOS-Switch——AI 正从离线预测走向电网实时拥塞控制的毫秒级闭环，这是 AI4Energy 从&quot;预测&quot;迈向&quot;控制&quot;的关键一步。同时，NVIDIA 与 IBM 相继发布表格基础模型，意味着负荷/电价等能源表格数据的建模范式正在被 foundation model 化；而数据驱动安全关键控制（arXiv 25131）为含扰动能源系统的安全性提供了理论保证，值得纳入方法工具箱。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-15">AI 每日简报 · 2026-12-15 周二</span>
     <button class="cbtn" data-copy="t-2026-12-15">📋 复制标题</button>
   </div>
@@ -682,56 +732,6 @@
 
 💡 今日观察
 今日最值得能源交叉研究者关注的信号是 **AI4S 在工业与材料侧的落地**：中化化工新材料大模型、亿脑万象工业大模型，以及 DeepMind 用 agent+形式化验证加速聚变量子算法，共同指向&quot;物理/材料/过程&quot;与 AI 的深度融合。与此同时，RL 动作空间自动涌现（YamRL）与 rubric 化奖励（RAR²）为能源调度这类动作/目标复杂的场景提供了新范式。凸优化理论方面 Muon vs SGD 的复杂度分离，则提醒我们在训练大规模能源优化模型时需重新审视优化器选择。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-30">AI 每日简报 · 2026-11-30 周一</span>
-    <button class="cbtn" data-copy="t-2026-11-30">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-30.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-30.mp3" download="2026-11-30.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-30">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-30">AI 每日简报 · 2026-11-30 周一
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· Google DeepMind 用智能体+形式化验证发现更快量子算法，面向聚变与化学模拟：DeepMind 发布博客，介绍以 agent teams 配合 formal verification 改进用于聚变和化学的量子算法。
-  来源：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
-· 零样本时间序列基础模型排行榜的分辨率问题被系统化提出（Vernier 工具）：论文指出公开 forecasting leaderboard 未声明其数据集能检测多小的性能差异，并提出 Vernier 从已发布文件中计算&quot;分辨率&quot;。
-  来源：https://huggingface.co/papers/2611.31619
-
-🧠 强化学习前沿 (RL for Energy)
-· RoboHarness-RL：面向 VLM 机器人操作的工具调用式智能体强化学习：先做监督微调，再用多轮 RL 提升紧凑开源 VLM 通过感知—规划—控制工具完成操作的能力。
-  来源：https://huggingface.co/papers/2611.32016
-· Boundary-Aware Policy Learning：智能体编排机器人操作中的&quot;交接边界&quot;问题：指出策略仅在有限起始状态集内可靠，而 agent 可能在区域外调用它，提出边界感知策略学习。
-  来源：https://huggingface.co/papers/2611.32238
-
-📐 AI4PDE 最新进展
-· DAWIN：阻尼原子波积分神经元，面向连续时间时空学习的通用原语：将空间投影与依赖经过时间的波激励耦合，以闭式阻尼演化维护局部复状态，可替换 MLP/Transformer/GNN 中的标准层。
-  来源：https://huggingface.co/papers/2611.30025
-· VideoCoS：可执行世界状态何时真正帮助视频推理与生成：将推理表述为状态查询、生成表述为状态编辑，用解耦的 agentic 框架检验可执行程序化世界状态的价值。
-  来源：https://huggingface.co/papers/2611.35375
-
-🔧 凸优化与能源系统
-· 3×3 矩阵乘法 rank-23 方案大规模数据集（62029 个互不等价方案）：用梯度下降+交替最小二乘与 flip graph 搜索生成，含三元/整数/有理系数，rank 23 为该格式已知最优。
-  来源：https://huggingface.co/papers/2611.31155
-· InitFree-SfM：无初始化 bundle adjustment 与学习式 SfM 结合：揭示 OSE 目标低值未必带来精确重建的优化—重建间隙，并给出改进方案。
-  来源：https://huggingface.co/papers/2611.31516
-
-💻 开源项目与代码
-· OpenVINO：开源 AI 推理优化与部署工具包：Intel 主导的推理优化工具链持续活跃，今日 +101 star。
-  来源：https://github.com/openvinotoolkit/openvino
-· miniMind：两小时从零训练 64M 小模型：极低成本 LLM 从零训练教学项目，今日 +353 star。
-  来源：https://github.com/jingyaogong/minimind
-
-💡 今日观察
-今天最值得关注的信号来自时间序列评测方法论：Vernier 指出 forecasting leaderboard 未声明可检测的最小差异，这对负荷与新能源功率预测的模型选型是直接警示——排行榜上的微小领先可能不具统计显著性。同时 DAWIN 这类连续时间神经元原语，为不规则采样的热/流体 PDE 数据提供了替代传统离散算子的新路径。能源领域今日无直接论文，但上述两条方法论进展最可能迁移到 AI4Energy 研究中。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
