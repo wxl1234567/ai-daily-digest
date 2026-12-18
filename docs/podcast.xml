@@ -15,6 +15,27 @@
     <image><url>https://jimmuji.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://jimmuji.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-18 周五</title>
+      <description>各位听众早上好，今天是十二月十八号，星期五。欢迎收听今天的 AI 行业每日播客。今天的看点相当集中，一边是 DeepMind 把人工智能直接推进到电网的毫秒级调度里，另一边是决策模型开始用概率而不是文本来输出答案，再加上 Arm 和 Anthropic 联手推动的工业设备统一标准，能源和工业的智能化正在往更深的地方走。
+先说说能源这块。DeepMind 今天发布了两项面向电网调度的工具，一个叫 CANOS-PST，一个叫 CANOS-Switch，核心能力是在毫秒级时间内帮电网运营商缓解输电阻塞。这件事的意义在于，AI 不再只是做预测，而是直接介入电网的实时控制决策，可以说是 AI 加能源落地的标杆案例。同一时间还有一篇论文提出了 Co-Design Games，把协同设计理论扩展成博弈模型，用来刻画交通网络、电力系统、港口和数据中心这些多主体各自追求目标时的策略互动，为电力系统的多主体规划和市场设计提供了一个新的博弈论建模思路。另外还有一项工作叫 Digital World Models，它学习云基础设施的物理规律，用来提前预测系统故障，而不是等故障发生后再被动检测。这种用世界模型做预测性维护的思路，完全可以迁移到能源系统里。
+接着看强化学习和决策模型。有一篇论文提出了 Implicit Neural Tokenizers，简称 INTs，用强化学习端到端地训练分词器，让分词器和语言模型联合优化。这个方法论的看点在于，强化学习可以驱动离散结构的端到端优化，这对能源领域的离散调度问题很有借鉴价值。
+然后是今天很值得关注的一条主线，决策模型的概率输出范式。Google 发布了 Gemini Decision 2，这是一个多模态决策模型，它不返回文本，而是直接给出各个选项的概率分布，在 Artificial Analysis 的 Decision Index 上拿到七十九分，输入成本是每一百万 token 零点一美元。NVIDIA 这边则推出了 Nemotron 3.5 Decision，一个面向 AI Agent 的开源八十亿参数决策模型，单次前向传播就能为每个选项返回概率，Decision Index 得分六十六，权重开放。这两个模型放在一起看，概率输出的范式特别适合嵌入能源系统的随机优化和风险决策流程，而轻量开源的那个版本，还能本地部署到能源边缘控制场景里。
+最后看开源和标准。OpenAI 的官方插件仓库登顶了 GitHub Trending，单日新增一千二百四十八个 star，它为 Agent 工具生态提供了标准化的插件接口，这能加速能源领域 Agent 工具链的构建。更重磅的是 Arm 和 Anthropic 在推动一个叫 MHS 的统一标准，也就是 Model Hardware Standard，这次扩展到了机器人和工业自动化，让 AI Agent 可以跨厂商发现并控制设备，AWS、Infineon 和 Universal Robots 已经参与测试，计划二零二七年上半年开源。跨厂商的设备控制标准，对能源物联网和工业自动化的意义非常重大。
+今日观察。DeepMind 的 CANOS 系列把 AI 直接嵌进电网的实时阻塞管理，标志着 AI 加能源正从预测类任务向毫秒级控制决策纵深推进；而 Gemini Decision 2 和 Nemotron 3.5 Decision 代表的概率输出决策模型范式，为能源系统的随机优化提供了新的建模方式；Arm 与 Anthropic 推动的 MHS 跨厂商设备标准，则可能重塑能源物联网和工业自动化的 Agent 部署方式。三条线汇在一起，就是今天最值得记住的信号。好，今天的播报就到这里，我们明天见。</description>
+      <itunes:summary>各位听众早上好，今天是十二月十八号，星期五。欢迎收听今天的 AI 行业每日播客。今天的看点相当集中，一边是 DeepMind 把人工智能直接推进到电网的毫秒级调度里，另一边是决策模型开始用概率而不是文本来输出答案，再加上 Arm 和 Anthropic 联手推动的工业设备统一标准，能源和工业的智能化正在往更深的地方走。
+先说说能源这块。DeepMind 今天发布了两项面向电网调度的工具，一个叫 CANOS-PST，一个叫 CANOS-Switch，核心能力是在毫秒级时间内帮电网运营商缓解输电阻塞。这件事的意义在于，AI 不再只是做预测，而是直接介入电网的实时控制决策，可以说是 AI 加能源落地的标杆案例。同一时间还有一篇论文提出了 Co-Design Games，把协同设计理论扩展成博弈模型，用来刻画交通网络、电力系统、港口和数据中心这些多主体各自追求目标时的策略互动，为电力系统的多主体规划和市场设计提供了一个新的博弈论建模思路。另外还有一项工作叫 Digital World Models，它学习云基础设施的物理规律，用来提前预测系统故障，而不是等故障发生后再被动检测。这种用世界模型做预测性维护的思路，完全可以迁移到能源系统里。
+接着看强化学习和决策模型。有一篇论文提出了 Implicit Neural Tokenizers，简称 INTs，用强化学习端到端地训练分词器，让分词器和语言模型联合优化。这个方法论的看点在于，强化学习可以驱动离散结构的端到端优化，这对能源领域的离散调度问题很有借鉴价值。
+然后是今天很值得关注的一条主线，决策模型的概率输出范式。Google 发布了 Gemini Decision 2，这是一个多模态决策模型，它不返回文本，而是直接给出各个选项的概率分布，在 Artificial Analysis 的 Decision Index 上拿到七十九分，输入成本是每一百万 token 零点一美元。NVIDIA 这边则推出了 Nemotron 3.5 Decision，一个面向 AI Agent 的开源八十亿参数决策模型，单次前向传播就能为每个选项返回概率，Decision Index 得分六十六，权重开放。这两个模型放在一起看，概率输出的范式特别适合嵌入能源系统的随机优化和风险决策流程，而轻量开源的那个版本，还能本地部署到能源边缘控制场景里。
+最后看开源和标准。OpenAI 的官方插件仓库登顶了 GitHub Trending，单日新增一千二百四十八个 star，它为 Agent 工具生态提供了标准化的插件接口，这能加速能源领域 Agent 工具链的构建。更重磅的是 Arm 和 Anthropic 在推动一个叫 MHS 的统一标准，也就是 Model Hardware Standard，这次扩展到了机器人和工业自动化，让 AI Agent 可以跨厂商发现并控制设备，AWS、Infineon 和 Universal Robots 已经参与测试，计划二零二七年上半年开源。跨厂商的设备控制标准，对能源物联网和工业自动化的意义非常重大。
+今日观察。DeepMind 的 CANOS 系列把 AI 直接嵌进电网的实时阻塞管理，标志着 AI 加能源正从预测类任务向毫秒级控制决策纵深推进；而 Gemini Decision 2 和 Nemotron 3.5 Decision 代表的概率输出决策模型范式，为能源系统的随机优化提供了新的建模方式；Arm 与 Anthropic 推动的 MHS 跨厂商设备标准，则可能重塑能源物联网和工业自动化的 Agent 部署方式。三条线汇在一起，就是今天最值得记住的信号。好，今天的播报就到这里，我们明天见。</itunes:summary>
+      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-18.mp3" length="1469520" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-18.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:04</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-17 周四</title>
       <description>各位听众早上好，今天是 2026 年 12 月 17 日，欢迎收听今天的 AI 行业每日播客。今天最值得关注的，是 AI 正在往电网实时控制层走，同时表格基础模型密集发布，还有世界模型的物理可信度问题被摆上台面。我们一条条聊。
 先说能源方向的重头戏。Google DeepMind 发布了 CANOS-PST 和 CANOS-Switch，能在毫秒级帮助电网运营商缓解输电阻塞。毫秒级这个量级很关键，它直接对应实时调度和拓扑切换，说明大厂已经不满足于做预测，而是把 AI 嵌进电网运行控制里了。
@@ -347,29 +368,6 @@ AI for PDE这边有两篇。一篇是把FFT边界元弹性求解和有限体积�
       <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-04.mp3</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>03:28</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-03 周四</title>
-      <description>各位听众，早上好，今天是2026年12月3日，欢迎收听AI行业每日播报。今天咱们聊的内容挺有意思，虽然纯能源领域的AI新闻不算多，但好几条方法论层面的进展，对做能源研究的朋友来说其实相当值得关注。咱们一条条来说。
-先看科学发现这块。Google DeepMind 发布了一个叫 CellGemma 的开放模型，基于 Gemma 4 E4B 构建，用的是 Apache 2.0 许可，能预测人体细胞对药物、细胞因子和 CRISPR 编辑的响应。这个模型训练时用了五点六四亿个细胞状态，关键是单张 GPU 就能跑。虽然它本身不是能源领域的，但这种单卡可跑的基础模型范式，完全可以迁移到能源材料和催化剂的筛选上，思路很值得借鉴。
-表格数据这边也有大动作。Prior Labs 发布了 TabPFN-4 表格基础模型，单次前向传播就能把最多一千万行数据当作上下文来用，目前通过 API 提供服务，开源权重计划在2027年发布。这个对能源领域的负荷预测、电价预测这些表格任务来说，是能直接受益的。
-再看强化学习前沿。AllenAI 发布了 MolmoWeb 2，用强化学习训练开放的视觉网页智能体，这套开放配方可以借鉴到电网巡检和运维的智能体上。另外 CohereWorld 提出了面向交互式世界模型的强化学习后训练方法，引入了跨动作分支一致性奖励和长时程循环一致性奖励，强化场景身份和几何在视角变化下的保持，这种奖励设计思路对能源系统仿真的物理一致性约束很有迁移价值。还有一篇论文证明，不需要领域特定的预训练或教师标注，只用通用预训练回归器就能实现视觉上下文强化学习，这能降低强化学习在能源控制任务里的预训练成本。
-几何和生成模型方面，Stereo Geometry Transformer 是一个面向全分辨率立体匹配的大 Transformer，保持简单的几何引导，零样本泛化能力很强，它这种几何约束加 Transformer 的范式，和 PDE 神经算子的几何先验思路是相通的。GaussianDiT 则是利用预训练的 3D 高斯基础模型，学习紧凑的结构化场景编码器，快速生成室内三维高斯场景，这种结构化隐扩散的思路可以用到风场、热场这类能源场景的场重建上。
-工程落地这块，AWS 推出了一个工具，能把开发者的自然语言规则转成数学上可验证的策略，让智能体没法违反，这对能源调度智能体的安全约束有直接借鉴意义。开源项目里，minimind 两小时从零训练一个六千四百万参数的大模型，训练流程完整开源，适合做能源小模型的快速原型；OpenVINO 则是边缘侧推理部署的标准工具链，电网终端和储能电池管理系统侧的模型部署都能用上。
-今日观察。今天纯 AI4Energy 的内容确实稀缺，但几条方法论进展值得能源研究者留意：TabPFN-4 的千万行上下文表格建模直接对应负荷和电价预测场景，AWS 的形式逻辑智能体约束为电力市场和调度智能体的安全合规提供了可验证的范式。强化学习方向集中在世界模型和视觉智能体的一致性奖励设计上，这种奖励构造思路，对能源系统仿真的物理一致性约束是有迁移价值的。好，今天的播报就到这里，我们明天见。</description>
-      <itunes:summary>各位听众，早上好，今天是2026年12月3日，欢迎收听AI行业每日播报。今天咱们聊的内容挺有意思，虽然纯能源领域的AI新闻不算多，但好几条方法论层面的进展，对做能源研究的朋友来说其实相当值得关注。咱们一条条来说。
-先看科学发现这块。Google DeepMind 发布了一个叫 CellGemma 的开放模型，基于 Gemma 4 E4B 构建，用的是 Apache 2.0 许可，能预测人体细胞对药物、细胞因子和 CRISPR 编辑的响应。这个模型训练时用了五点六四亿个细胞状态，关键是单张 GPU 就能跑。虽然它本身不是能源领域的，但这种单卡可跑的基础模型范式，完全可以迁移到能源材料和催化剂的筛选上，思路很值得借鉴。
-表格数据这边也有大动作。Prior Labs 发布了 TabPFN-4 表格基础模型，单次前向传播就能把最多一千万行数据当作上下文来用，目前通过 API 提供服务，开源权重计划在2027年发布。这个对能源领域的负荷预测、电价预测这些表格任务来说，是能直接受益的。
-再看强化学习前沿。AllenAI 发布了 MolmoWeb 2，用强化学习训练开放的视觉网页智能体，这套开放配方可以借鉴到电网巡检和运维的智能体上。另外 CohereWorld 提出了面向交互式世界模型的强化学习后训练方法，引入了跨动作分支一致性奖励和长时程循环一致性奖励，强化场景身份和几何在视角变化下的保持，这种奖励设计思路对能源系统仿真的物理一致性约束很有迁移价值。还有一篇论文证明，不需要领域特定的预训练或教师标注，只用通用预训练回归器就能实现视觉上下文强化学习，这能降低强化学习在能源控制任务里的预训练成本。
-几何和生成模型方面，Stereo Geometry Transformer 是一个面向全分辨率立体匹配的大 Transformer，保持简单的几何引导，零样本泛化能力很强，它这种几何约束加 Transformer 的范式，和 PDE 神经算子的几何先验思路是相通的。GaussianDiT 则是利用预训练的 3D 高斯基础模型，学习紧凑的结构化场景编码器，快速生成室内三维高斯场景，这种结构化隐扩散的思路可以用到风场、热场这类能源场景的场重建上。
-工程落地这块，AWS 推出了一个工具，能把开发者的自然语言规则转成数学上可验证的策略，让智能体没法违反，这对能源调度智能体的安全约束有直接借鉴意义。开源项目里，minimind 两小时从零训练一个六千四百万参数的大模型，训练流程完整开源，适合做能源小模型的快速原型；OpenVINO 则是边缘侧推理部署的标准工具链，电网终端和储能电池管理系统侧的模型部署都能用上。
-今日观察。今天纯 AI4Energy 的内容确实稀缺，但几条方法论进展值得能源研究者留意：TabPFN-4 的千万行上下文表格建模直接对应负荷和电价预测场景，AWS 的形式逻辑智能体约束为电力市场和调度智能体的安全合规提供了可验证的范式。强化学习方向集中在世界模型和视觉智能体的一致性奖励设计上，这种奖励构造思路，对能源系统仿真的物理一致性约束是有迁移价值的。好，今天的播报就到这里，我们明天见。</itunes:summary>
-      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-03.mp3" length="1369728" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-03.mp3</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>03:48</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
