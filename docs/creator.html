@@ -36,6 +36,52 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-21">AI 每日简报 · 2026-12-21 周一</span>
+    <button class="cbtn" data-copy="t-2026-12-21">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-21.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-21.mp3" download="2026-12-21.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-21">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-21">AI 每日简报 · 2026-12-21 周一
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· Google DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网阻塞：利用 AI 决策模型在毫秒级时间内辅助电网运营商缓解输电阻塞，是 AI 直接介入电力系统实时运行的标志性进展。
+  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+· Meta 大型 AI 数据中心引发电力基础设施争议：Meta 在路易斯安那州的数据中心迫使当地公用事业公司 Entergy 新建七座燃气电厂，路易斯安那州公共服务委员会已批准，引发居民电价上涨担忧，并考验国会新许可法。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law
+· 专家评审基准与领域专用 LLM 用于地下测井解释（WellLogBench）：首个经专家评审的测井解释基准，含 1,075 条验证问答对，覆盖六种岩相，累计超过 1,000 小时专家审核，用于评估 LLM 在油气储层识别中的能力。
+  来源：https://huggingface.co/papers/2612.29327
+
+🧠 强化学习前沿 (RL for Energy)
+· PACE-GRPO：面向扩散机器人策略的在线 RL 探索新框架：针对扩散式通用机器人策略的后训练，提出基于 GRPO 的持续动作扰动集中探索框架，解决高维去噪步与动作块空间中的探索难题。
+  来源：https://huggingface.co/papers/2612.17766
+
+📐 AI4PDE 最新进展
+· PhyState：从 RGB 到物理约束的 4D 潜空间世界模型：不预测像素，而是预测物体在三维空间中的位置、速度与碰撞时刻，从预训练视觉编码器构建紧凑 4D 潜空间并滚动生成多种未来。
+  来源：https://huggingface.co/papers/2612.28870
+
+🔧 凸优化与能源系统
+· OpenAI 内部模型声称证明 BSD 猜想弱形式：OpenAI 称其内部 AI 模型给出了 Birch and Swinnerton-Dyer 猜想弱形式的证明，Lean 形式化与自然语言证明已发布于 GitHub，但尚未经同行评审。
+  来源：https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/
+
+💻 开源项目与代码
+· antirez/ds4：DeepSeek 4 Flash 与 PRO 本地推理引擎：支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 本地推理引擎，由 Redis 作者 antirez 发布，今日 +202 star。
+  来源：https://github.com/antirez/ds4
+· HiveForensics-AI/knolo-core：AI Agent 间可验证知识共享框架：将知识打包为可移植、可验证的 Knowledge Image，通过 MCP 本地挂载并证明使用来源，无需向量数据库，今日 +327 star。
+  来源：https://github.com/HiveForensics-AI/knolo-core
+
+💡 今日观察
+今天最值得能源交叉研究者关注的信号是 Google DeepMind 的 CANOS-PST/CANOS-Switch——AI 正从离线预测走向电网实时阻塞控制的毫秒级决策闭环，这与凸优化中的安全约束调度形成直接互补。与此同时，Meta 数据中心迫使新建七座燃气电厂的事件表明，AI 算力负荷已成为电力规划中不可忽视的新增变量，能源系统建模需要将数据中心作为一类新型柔性/刚性负荷纳入。此外，WellLogBench 的发布提示能源领域专属 LLM 评测基准正在起步，值得关注其方法论向电力文本与调度日志的迁移。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-20">AI 每日简报 · 2026-12-20 周日</span>
     <button class="cbtn" data-copy="t-2026-12-20">📋 复制标题</button>
   </div>
@@ -678,50 +724,6 @@ DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着
 
 💡 今日观察
 今天最明确的信号是“基础模型向物理与时间序列下沉”：Chronos-3 的文本引导零样本预测与 Crashtral 的少样本物理代理模型，共同指向能源领域“预训练基础模型+领域微调”的落地路径。HilbNets 为图结构物理系统提供了带理论保证的统一算子学习框架，值得关注其向电网潮流与热网方程的迁移。RL 侧 TMin 对奖励黑客的系统化研究，提醒能源调度智能体的奖励设计需要可审计性。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-06">AI 每日简报 · 2026-12-06 周日</span>
-    <button class="cbtn" data-copy="t-2026-12-06">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-06.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-06.mp3" download="2026-12-06.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-06">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-06">AI 每日简报 · 2026-12-06 周日
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· OpenAI 因 AI 数据中心能耗问题被提交联合国人权理事会气候投诉：投诉指控 OpenAI 未能采取足够措施缓解高能耗 AI 数据中心对气候变化造成的“人权损害”。
-  来源：https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
-
-🧠 强化学习前沿 (RL for Energy)
-· TMin：高效后训练终端智能体，使学术算力也能研究 Reward Hacking：提出低成本 RL 后训练方案，将环境需求从数千个降至可在学术级算力下复现，用于系统研究奖励黑客行为。
-  来源：https://huggingface.co/papers/2612.04874
-· Ai2 发布 MolmoWeb 2：用强化学习训练的开源视觉 Web 智能体：4B/9B/27B 三档模型，27B 在 WebVoyager 达 94.2%，全部基于 RL 训练。
-  来源：https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/
-· NetHack+：面向长程智能体研究的可配置环境：升级版游戏引擎提供 17 种难度设置、吞吐量为 NLE 的 2.1 倍，并集成 Gym 与 PettingZoo 接口。
-  来源：https://huggingface.co/papers/2612.06161
-
-📐 AI4PDE 最新进展
-· Mistral AI 发布 Crashtral：1.5B 碰撞仿真基础模型：预测整车正面碰撞的形变、应力与塑性应变，微调所需仿真次数比从头训练少 6.8–27 倍，明年 1 月开放权重。
-  来源：https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/
-· IPE：面向视频的逆物理引擎：前馈网络直接从真实视频恢复像素对齐的运动控制物理属性稠密图，无需逐场景拟合仿真器，采用贝叶斯融合估计。
-  来源：https://huggingface.co/papers/2612.06280
-
-💻 开源项目与代码
-· Google DeepMind 开源 formal-papers：AI 校验的 Lean 4 数学与 CS 形式化集合：配套发布近 28,000 篇论文的 AI 生成 Lean 形式化，全部经 AI 校验。
-  来源：https://github.com/google-deepmind/formal-papers / https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/
-· NVIDIA 开源 Kumo Engine：在关系数据库上训练 GNN：Apache 2.0 的 Python/Rust 引擎，将关系表转为磁盘图，从 NVMe 采样时间正确的邻域，支持十亿行级企业数据训练 GNN。
-  来源：https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/
-
-💡 今日观察
-今日资讯中 AI4Energy 直接相关内容稀少，唯一强信号是 OpenAI 因数据中心能耗被提交联合国人权投诉——AI 算力的能源外部性正从工程问题升级为法律与政策约束，这将反过来催生数据中心负荷预测、碳感知调度与能耗核算的研究需求。方法层面，Crashtral 的“物理仿真基础模型+少样本微调”与 IPE 的“无仿真器物理反演”构成 AI4PDE 两条互补路线，值得能源领域流体/传热/结构仿真研究者重点跟进；RL 侧 TMin 的低成本训练配方对学术算力下的能源调度智能体研究具有直接可复现价值。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
