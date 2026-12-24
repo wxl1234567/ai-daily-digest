@@ -36,6 +36,54 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-24">AI 每日简报 · 2026-12-24 周四</span>
+    <button class="cbtn" data-copy="t-2026-12-24">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-24.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-24.mp3" download="2026-12-24.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-24">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-24">AI 每日简报 · 2026-12-24 周四
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· TensorAxiom：工业仿真迈入通用物理基础模型时代：物原科技发布 TensorAxiom，探索物理 AI 的 Scaling 方向，在 12 个领域 30 项仿真任务中达到工业级精度。
+  来源：https://www.qbitai.com/2026/12/519067.html
+· 微流控能否解决数据中心散热难题：IEEE Spectrum 报道微流控冷却技术应对 AI 数据中心日益增长的散热与能耗挑战，冷却占数据中心总能耗高达 40%。
+  来源：https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
+
+📐 AI4PDE 最新进展
+· Count the Books, Not the Words: 神经 PDE 代理模型的 Scaling Laws：研究者在 ISLA（边界驱动 PDE 的 Transformer）上测试 Chinchilla 缩放律，发现 PDE 代理模型的参数-数据缩放规律与语言模型显著不同。
+  来源：https://huggingface.co/papers/2612.25545
+· Separable Latent Evolution DeepONet：时间外推与细网格高效训练：提出可分离潜在演化 DeepONet，解决神经算子对时间依赖 PDE 的时间外推难题，避免自回归误差累积。
+  来源：https://arxiv.org/abs/2612.38293v1
+
+🧠 强化学习前沿 (RL for Energy)
+· Beyond Uniform Fisher Non-Degeneracy: 策略优化的探索性兼容回归：放宽策略梯度全局收敛分析中的均匀 Fisher 非退化假设，提出更一般的收敛条件。
+  来源：https://arxiv.org/abs/2612.38297v1
+· Close Encounters: 接触密集型具身交互的去中心化多智能体策略学习：提出去中心化多智能体 RL 框架，解决接触密集型协作中的协调问题，仅使用部分自我中心观测。
+  来源：https://huggingface.co/papers/2612.37736
+
+🔧 凸优化与能源系统
+· Towards Optimal Rule-Compliant Legal Decisions: LLM 与数值求解器配对：比较 LLM 直接回答与将规则翻译为约束后交由数值求解器优化的两种范式，实现预算约束下的最优合规决策。
+  来源：https://arxiv.org/abs/2612.38286v1
+
+💻 开源项目与代码
+· NVIDIA/NOCA：开源计算机使用 Agent：NVIDIA 开源 Open Computer Agent，支持桌面、浏览器和终端工作流的隔离目标机操作，日增 2957 star。
+  来源：https://github.com/NVIDIA/NOCA
+· vLLM：高吞吐 LLM 推理引擎：持续活跃的高吞吐、内存高效 LLM 推理与服务平台，日增 55 star。
+  来源：https://github.com/vllm-project/vllm
+
+💡 今日观察
+今天最值得能源交叉研究者关注的信号是 **PDE 代理模型的 Scaling Laws 研究**（ISLA 论文）——它首次系统性地检验了 Chinchilla 缩放律在物理仿真领域的适用性，发现与语言模型截然不同的缩放规律，这对能源领域大规模 PDE 仿真代理模型的训练策略有直接指导意义。此外，**TensorAxiom** 的发布标志着工业物理基础模型开始追求跨领域泛化，能源系统（热传导、流体、电磁）有望成为其重要落地场景。LLM+数值求解器的混合范式（法律决策论文）也为能源约束优化提供了新的架构思路。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-23">AI 每日简报 · 2026-12-23 周三</span>
     <button class="cbtn" data-copy="t-2026-12-23">📋 复制标题</button>
   </div>
@@ -656,46 +704,6 @@ DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着
 
 💡 今日观察
 今天最清晰的信号是&quot;算力—电力&quot;耦合正在从口号变成可测量、可调度的工程对象：OpenAI 给出单次查询的水耗/能耗估算，CLEER-Text 提供闭源模型能耗的统计估计框架，而 96MW 数据中心以延迟计算任务参与电网需求响应，三者共同勾勒出 AI 负荷建模与柔性调度的研究闭环。与此同时，OpenAI 内部模型在流体/结构仿真中的自主设计优化，提示 AI4PDE 正从&quot;求解方程&quot;走向&quot;闭环设计优化&quot;，这对能源装备与热管理仿真研究是值得跟踪的范式迁移。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-09">AI 每日简报 · 2026-12-09 周三</span>
-    <button class="cbtn" data-copy="t-2026-12-09">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-09.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-09.mp3" download="2026-12-09.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-09">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-09">AI 每日简报 · 2026-12-09 周三
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· 当算力狂奔，谁来调度数据中心的&quot;算电热冷&quot;？：光合智能发布物理 AI 引擎，面向算力基础设施的&quot;算-电-热-冷&quot;协同调度，强调确定性控制。
-  来源：https://www.qbitai.com/2026/12/515936.html
-
-🧠 强化学习前沿 (RL for Energy)
-· OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents：提出有序状态变化预测作为辅助任务，从有限环境交互中提取更多监督信号，提升长程任务 RL 样本效率。
-  来源：https://huggingface.co/papers/2612.13675
-
-🔧 凸优化与能源系统
-· A Note on &quot;Equilibrium Identification and Selection in Finite Games&quot;：指出 Crönert &amp; Minner (2024) 的 eSGM 算法&quot;终止即返回全部 Nash 均衡&quot;的完备性主张在背包博弈上失效，并给出修正的终止证书。
-  来源：https://arxiv.org/abs/2612.13689
-· ITEM-x: Uniquely Optimal Acceleration via Sharp Zero-Chains：构造 sharp zero-chains，给出 L-光滑 μ-强凸最小化下固定步长一阶方法的精确最优加速保证。
-  来源：https://arxiv.org/abs/2612.13685
-
-💻 开源项目与代码
-· magnitudedev/magnitude：开源推理引擎，将模型分布到 GPU、RAM、SSD 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 及纯 CPU。
-  来源：https://github.com/magnitudedev/magnitude
-· unslothai/unsloth：本地 LLM 与扩散模型训练/运行 UI，支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、MiniMax-H3 等模型。
-  来源：https://github.com/unslothai/unsloth
-
-💡 今日观察
-今日资讯以通用 AI 安全、图像生成与 Agent 基础设施为主，严格符合 AI4Energy/RL/PDE/凸优化四类的高质量内容稀少，故仅精选少量边缘相关条目。值得留意的信号是数据中心&quot;算电热冷&quot;协同调度开始以物理 AI 引擎形式产品化，这是算力-能源耦合的直接落点，建议持续跟踪其建模方法与确定性控制手段。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
