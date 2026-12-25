@@ -36,6 +36,56 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-25">AI 每日简报 · 2026-12-25 周五</span>
+    <button class="cbtn" data-copy="t-2026-12-25">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-25.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-25.mp3" download="2026-12-25.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-25">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-25">AI 每日简报 · 2026-12-25 周五
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· 微流控能否解决数据中心最大的散热挑战？：IEEE Spectrum 报道微流控冷却技术，指出冷却已占数据中心总能耗高达 40%，随着 AI 负载推高芯片热负荷，散热瓶颈正在威胁现有基础设施。
+  来源：https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
+· 太阳风暴预警系统将如何向地球发出警报：IEEE Spectrum 介绍面向太阳风暴的早期预警系统架构，涉及空间天气监测与预警信息分发。
+  来源：https://spectrum.ieee.org/guarding-from-solar-storms
+
+🧠 强化学习前沿 (RL for Energy)
+· 异步 RL 的正确做法：先平衡节点，再约束陈旧度：论文形式化了 disaggregated async RL 中 train:rollout 节点比例如何决定系统处于 train-bound 还是 rollout-bound 区间，并影响步时与数据陈旧度。
+  来源：https://huggingface.co/papers/2612.39594
+· 深度强化学习的可认证鲁棒性：综述：系统梳理 DRL 可认证鲁棒性方法，提供在给定扰动界内对所有可能扰动均成立的理论保证，区别于经验性鲁棒方法。
+  来源：https://arxiv.org/abs/2612.40271v1
+
+📐 AI4PDE 最新进展
+· 双交互波动力学：计算波系统中的相位相干干涉与耗散积分：提出兼顾相位相干关系交互与不规则时间间隔外力积分的方法，针对驱动-耗散波系统仿真与异步连续时间序列建模中的步长刚性/算子分裂误差问题。
+  来源：https://arxiv.org/abs/2612.40287v1
+· 双曲 PDE 算子学习中注意力究竟关注什么（PITT）：直接干预 PITT 的注意力机制，在无粘 Burgers 方程与变系数线性对流方程上检验注意力是否真正被使用，指出注意力图仅提供相关性证据。
+  来源：https://huggingface.co/papers/2612.39322
+
+🔧 凸优化与能源系统
+· 神经细胞自动机用于组合优化：提出用神经细胞自动机学习可行解空间分布，与贪心下降、模拟退火、Langevin 采样等强启发式方法对比，试图在图上组合优化中稳定超越强采样方法。
+  来源：https://huggingface.co/papers/2612.37874
+· 二次直觉的极限：大步长 LLM 优化中的 Hessian 旋转：发现从二次模型直觉推导出的若干优化处方在 LLM 预训练中失效，识别出四个显著现象，挑战以二次理论设计优化算法的范式。
+  来源：https://arxiv.org/abs/2612.40275v1
+
+💻 开源项目与代码
+· NVIDIA/NOCA：NVIDIA 开源计算机使用 Agent（NOCA），提供桌面、浏览器与终端工作流的 CLI，可在隔离目标机器上运行。
+  来源：https://github.com/NVIDIA/NOCA
+· BerriAI/litellm：Rust 核心 + Python SDK 的轻量 AI Gateway，支持 100+ LLM API 统一调用，含成本追踪、护栏、负载均衡与日志。
+  来源：https://github.com/BerriAI/litellm
+
+💡 今日观察
+今天与 AI4Energy 直接相关的信号集中在两处：一是数据中心冷却能耗（占 40%）被 IEEE Spectrum 单独拎出，说明 AI 算力扩张正在把“热管理/能效”推成能源交叉研究的硬约束；二是 PDE 算子学习（PITT 注意力干预）与异步 RL 稳定性、DRL 可认证鲁棒性同日出现，指向一个共同趋势——能源领域的 AI 方法正从“能跑”转向“可解释、可保证、可部署”。凸优化侧则出现对二次直觉失效的反思，值得能源优化研究者留意算法设计假设的边界。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-24">AI 每日简报 · 2026-12-24 周四</span>
     <button class="cbtn" data-copy="t-2026-12-24">📋 复制标题</button>
   </div>
@@ -652,58 +702,6 @@ DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着
 
 💡 今日观察
 今日与能源直接相关的高质量信号集中在&quot;算力—电力&quot;耦合：Aurora 的电网响应型数据中心与 OpenAI 能耗披露，共同指向 AI 基础设施正成为电力系统需求侧的重要变量，值得从需求响应与负荷预测角度建模。方法论层面，AutoSim 的&quot;数据驱动自动生成物理仿真器&quot;与 FlowRDM 的无梯度奖励优化，为能源领域的 PDE 代理建模与调度策略优化提供了可迁移的新范式。RL 方向当日缺乏能源场景的直接应用，建议持续跟踪 arXiv 与能源顶刊的交叉投稿。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-10">AI 每日简报 · 2026-12-10 周四</span>
-    <button class="cbtn" data-copy="t-2026-12-10">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-10.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-10.mp3" download="2026-12-10.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-10">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-10">AI 每日简报 · 2026-12-10 周四
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· OpenAI 首次披露 ChatGPT/Codex 单次查询的水耗与能耗：OpenAI 发布研究报告，估算每次查询的能源、水与碳排放，并说明方法论与局限。
-  来源：https://openai.com/index/how-much-water-and-electricity-does-ai-use
-· OpenAI &quot;Power Users&quot; 推高水耗与能耗：Wired 报道新报告揭示重度用户查询的资源成本，但 OpenAI 仍未披露整体水/能耗总量。
-  来源：https://www.wired.com/story/openai-power-users-water-and-energy-use/
-· 96MW 数据中心以&quot;反向&quot;方式服务电网：算力可调柔性：IEEE Spectrum 报道一座在建数据中心在收到电网紧张信号时，通过减速、暂停、延迟计算任务来降负荷，而非切换备用电源。
-  来源：https://spectrum.ieee.org/aurora-energy-flexible-data-center
-· OpenAI 内部模型自主优化流体力学/结构力学仿真设计：内部模型在流体力学、结构力学与机器人仿真中自主优化工程设计，推理时间增加后未见任务平均分从 0.26 翻倍至 0.52。
-  来源：https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/
-· Mazda 与 OpenAI 用 Astra 智能体重做汽车设计仿真：双方探索用 AI 智能体在仿真中测试碰撞部件、改进空气动力学。
-  来源：https://openai.com/index/mazda-openai-automotive-design-astra
-
-🧠 强化学习前沿 (RL for Energy)
-· Phycoder：用高效 RL 将通用 VLM 训练为原生机器人智能体：针对现有端到端 RL 管线上下文爆炸（LIBERO 上耗费 33k H100 小时并触及 256k 上下文）的问题，提出更高效的在线 RL 方案。
-  来源：https://arxiv.org/abs/2612.15470v1
-· pix2mem-agent：用 RL 训练个性化视觉记忆写入智能体：通过强化学习训练智能体自主探索用户长期照片历史，构建上下文化视觉记忆。
-  来源：https://huggingface.co/papers/2612.15489
-· 对比蒸馏新思路：用&quot;可靠更差教师&quot;做负向引导：提出以强教师与其自然语言负向引导版本做对比，替代传统&quot;RL 教师 vs 基座策略&quot;的对比蒸馏，提升可扩展性。
-  来源：https://arxiv.org/abs/2612.15491v1
-
-📐 AI4PDE 最新进展
-· CLEER-Text：用剪枝代理模型估算闭源模型推理能耗：提出四阶段框架，通过测试主动参数剪枝的开源模型获取功耗与延迟真值，进而估计闭源模型 prefill 与输出 token 的能耗均值与方差。
-  来源：https://arxiv.org/abs/2612.15475v1
-· AHa-3D：面向 Real2Sim 的 3D 反馈-精修闭环：系统研究编码智能体&quot;渲染—对比—改场景程序&quot;的闭环，指出误差定位与修正两环节的问题并提出改进。
-  来源：https://arxiv.org/abs/2612.15487v1
-
-💻 开源项目与代码
-· magnitude：把模型分散到 GPU/RAM/SSD 的开源推理引擎：支持 Apple Silicon、NVIDIA、AMD、Intel 及纯 CPU，让大模型在普通 Mac/PC 上运行，单日 +1,598 star。
-  来源：https://github.com/magnitudedev/magnitude
-· unsloth：本地 LLM/扩散模型训练与运行 UI：支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等，单日 +344 star。
-  来源：https://github.com/unslothai/unsloth
-
-💡 今日观察
-今天最清晰的信号是&quot;算力—电力&quot;耦合正在从口号变成可测量、可调度的工程对象：OpenAI 给出单次查询的水耗/能耗估算，CLEER-Text 提供闭源模型能耗的统计估计框架，而 96MW 数据中心以延迟计算任务参与电网需求响应，三者共同勾勒出 AI 负荷建模与柔性调度的研究闭环。与此同时，OpenAI 内部模型在流体/结构仿真中的自主设计优化，提示 AI4PDE 正从&quot;求解方程&quot;走向&quot;闭环设计优化&quot;，这对能源装备与热管理仿真研究是值得跟踪的范式迁移。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
