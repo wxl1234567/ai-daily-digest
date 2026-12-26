@@ -36,6 +36,58 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-26">AI 每日简报 · 2026-12-26 周六</span>
+    <button class="cbtn" data-copy="t-2026-12-26">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-26.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-26.mp3" download="2026-12-26.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-26">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-26">AI 每日简报 · 2026-12-26 周六
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· 微流控技术有望解决数据中心冷却难题：IEEE Spectrum 报道微流控冷却方案，冷却占数据中心总能耗高达 40%，AI 负载推高处理器热负荷使冷却成为能源瓶颈。
+  来源：https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
+· Google 用 ADK 和 MCP 构建数据中心供应链 AI 平台：Google 开发者博客详解如何用 Agent Development Kit 与 Model Context Protocol 搭建数据中心供应链 AI 平台。
+  来源：https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/
+
+🧠 强化学习前沿 (RL for Energy)
+· 腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速：腾讯云与 MiniMax 合作优化 RL 训练沙箱环境，显著提升大模型强化学习训练效率。
+  来源：https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&amp;utm_medium=article
+· Nesterov Policy Optimization：提出 Nesterov 策略优化算法，解决 off-policy RL 训练中异步 rollout、策略陈旧性和训练-推理不匹配带来的能力权衡问题。
+  来源：https://huggingface.co/papers/2612.41057
+· RUA-R1：跨异构模拟器扩展机器人使用 Agent 的强化学习：通过纯在线 RL 从 Qwen3.8-27B 训练通用机器人使用 Agent，跨模拟器训练提升泛化能力。
+  来源：https://arxiv.org/abs/2612.41437v1
+
+📐 AI4PDE 最新进展
+· PhysBarrier-WM：无除法多面体控制屏障与结构保持在线世界模型：提出三层控制与安全屏蔽架构，用无除法 Primal-KKT 求解器和无状态 antithetic dithering 解决接触丰富操作中的量化偏差与 QP 滤波停滞问题。
+  来源：https://huggingface.co/papers/2612.41052
+· BambooSR：物理感知隐式神经表示超分辨暗物质探测：将 PandaX-4T 探测器的稀疏光学信号重建表述为连续场超分辨问题，用物理感知 INR 提升暗物质探测重建精度。
+  来源：https://huggingface.co/papers/2612.31909
+
+🔧 凸优化与能源系统
+· Adaptive Gradient Descent Breaks the Silver Rate：构造确定性自适应步长策略，在光滑凸最小化中达到 O(T^{-51/40}) 的 last-iterate 收敛率，突破 Silver Stepsize Schedule 的 Θ(T^{-s}) 最优率。
+  来源：https://huggingface.co/papers/2612.38130
+
+💻 开源项目与代码
+· mlflow：开源 AI 工程平台，支持 Agent、LLM 和 ML 模型的调试、评估、监控与优化，管理模型和数据访问。
+  来源：https://github.com/mlflow/mlflow
+· litellm：Rust 核心 + Python SDK 的轻量 AI 网关，支持 100+ LLM API 统一调用，含成本追踪、护栏、负载均衡和日志。
+  来源：https://github.com/BerriAI/litellm
+· pydantic/monty：用 Rust 编写的安全 Python 沙箱，专为 AI 生成的代码设计。
+  来源：https://github.com/pydantic/monty
+
+💡 今日观察
+今天最值得能源交叉研究者关注的信号来自优化理论侧：Adaptive Gradient Descent 突破 Silver Rate 的收敛率结果，以及 PhysBarrier-WM 中无除法 KKT 求解器的设计，都指向能源系统在线优化与安全约束求解的新工具。同时，数据中心冷却能耗（占 40%）与微流控方案提醒我们，AI 自身的能源足迹正在成为 AI4Energy 不可忽视的研究对象。RL 基础设施（腾讯云沙箱优化）和 Nesterov Policy Optimization 的进展则为能源调度 RL 的稳定训练提供了底层支撑。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-25">AI 每日简报 · 2026-12-25 周五</span>
     <button class="cbtn" data-copy="t-2026-12-25">📋 复制标题</button>
   </div>
@@ -650,58 +702,6 @@ DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着
 
 💡 今日观察
 今日最明确的信号来自电网侧：DeepMind 的 CANOS 系列把 AI 直接嵌入阻塞调度闭环，而 96MW 柔性数据中心与 OpenAI 的分层能耗数据共同指向“算力负荷作为可调度资源”这一交叉命题。对 AI4Energy 研究者而言，数据中心负荷建模 + 需求响应调度正成为兼具数据可得性与工程紧迫性的高价值方向；同时 AutoSim 提示“Agent 自动生成物理仿真器”可能重塑 PDE 代理建模的工作流。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-11">AI 每日简报 · 2026-12-11 周五</span>
-    <button class="cbtn" data-copy="t-2026-12-11">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-11.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-11.mp3" download="2026-12-11.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-11">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-11">AI 每日简报 · 2026-12-11 周五
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· Mazda 与 OpenAI 用 Astra 重构汽车设计流程：Mazda 与 OpenAI 合作，把 AI agent 引入汽车设计，用仿真测试碰撞部件、优化空气动力学。
-  来源：https://openai.com/index/mazda-openai-automotive-design-astra
-· OpenAI 披露&quot;重度用户&quot;推高水耗与能耗：新报告量化了单次查询的资源成本，但 OpenAI 仍未披露整体水耗与能耗。
-  来源：https://www.wired.com/story/openai-power-users-water-and-energy-use/
-· Aurora 数据中心演示&quot;电网友好&quot;运行模式：这座 96MW 设施计划于 2027 年初投运，会在收到电网承压信号时自动降低算力负载，而不是切换到备用电源。
-  来源：https://spectrum.ieee.org/aurora-energy-flexible-data-center
-
-🧠 强化学习前沿 (RL for Energy)
-· Imago：用在线 RL 后训练解锁组合式文生图：提出面向组合式 T2I 生成的在线 RL 后训练方案，系统审计了奖励、评估与 rollout 采样设计。
-  来源：https://huggingface.co/papers/2612.16496
-· FlowRDM：把流模型后训练建模为表示分布匹配：在特征空间中将样本匹配到奖励加权分布，无需奖励梯度即可用高奖励样本引导更新，并在具身控制中验证。
-  来源：https://huggingface.co/papers/2612.16508
-
-📐 AI4PDE 最新进展
-· Sakana AI AutoSim 将物理数据转为可执行仿真代码：开源框架让编码 agent 从数据写出可读的物理仿真器，在 20 个数据集中的 9 个上取得最低末步误差，优于 ShinkaEvolve 与 DISCO。
-  来源：https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/
-· SoPhy：通过自蒸馏生成物理合理的视频：利用生成模型自身的稀疏关键帧条件提升运动物理合理性，无需外部理解模型。
-  来源：https://arxiv.org/abs/2612.17344v1
-· RhoVER：用等变表示学习电子密度：用机器学习快速预测分子电子密度，并系统评估其复现实验可观测量与向大系统泛化的能力。
-  来源：https://arxiv.org/abs/2612.17340v1
-
-🔧 凸优化与能源系统
-· Lean 4 中机器验证的计算群论算法：形式化了 Schreier-Sims 稳定链、BSGS 筛选与回溯有序划分等可执行代数算法。
-  来源：https://huggingface.co/papers/2609.38492
-
-💻 开源项目与代码
-· MiniMax 开源 MFlashKV：SSD 上的 KV Cache 引擎达到 HBM 速度：GPU 驱动的 NVMe 引擎从 SSD 服务稀疏注意力 KV cache，在 agent 轨迹上匹配全 HBM 吞吐并扩展至 53.8K tokens/s。
-  来源：https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/
-· KTransformers-FineTune：异构 MoE 微调系统：用 CPU-GPU 协同计算替代 offload，结合布局感知内存引擎与抗偏斜调度，支持万亿参数 MoE 本地微调。
-  来源：https://huggingface.co/papers/2612.13730
-
-💡 今日观察
-今日与能源直接相关的高质量信号集中在&quot;算力—电力&quot;耦合：Aurora 的电网响应型数据中心与 OpenAI 能耗披露，共同指向 AI 基础设施正成为电力系统需求侧的重要变量，值得从需求响应与负荷预测角度建模。方法论层面，AutoSim 的&quot;数据驱动自动生成物理仿真器&quot;与 FlowRDM 的无梯度奖励优化，为能源领域的 PDE 代理建模与调度策略优化提供了可迁移的新范式。RL 方向当日缺乏能源场景的直接应用，建议持续跟踪 arXiv 与能源顶刊的交叉投稿。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>

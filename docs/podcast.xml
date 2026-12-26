@@ -15,6 +15,29 @@
     <image><url>https://jimmuji.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://jimmuji.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-26 周六</title>
+      <description>各位听众早上好，今天是 2026 年 12 月 26 日，欢迎收听 AI 行业每日播报。今天咱们先从数据中心聊起，因为 AI 的能耗问题正变得越来越绕不开，然后再看看强化学习、优化理论和几个值得留意的开源工具。
+先说数据中心。IEEE Spectrum 报道了一个挺有意思的方向，用微流控技术给数据中心降温。为什么值得聊？因为冷却现在已经占到数据中心总能耗的百分之四十，AI 负载把处理器热负荷推得越来越高，冷却成了实打实的能源瓶颈。另一边，Google 开发者博客详细讲了他们怎么用 Agent Development Kit 和 Model Context Protocol 搭一个数据中心供应链的 AI 平台。这套 Agent 架构其实不只管供应链，能源和算力基础设施的调度都能借鉴。
+接着看强化学习这边。腾讯云和 MiniMax 合作，完成了二十多项沙箱优化，给大模型强化学习训练提了速，这类底层基础设施的改进，会直接加快能源调度等强化学习应用的迭代节奏。算法层面，有一篇 Nesterov Policy Optimization 的论文值得关注，它针对的是离线策略训练里异步采样、策略陈旧、训练和推理不匹配这些老问题，对能源调度这类强化学习训练有直接参考价值。还有 RUA-R1，用纯在线强化学习从 Qwen3.8-27B 训练机器人使用 Agent，跨不同模拟器训练来提升泛化能力，这种多环境泛化的思路，对多能源系统联合调度也有启发。
+再往理论和物理约束方向看。PhysBarrier-WM 提出了无除法的多面体控制屏障和结构保持的在线世界模型，核心是一个无除法的 Primal-KKT 求解器，解决接触丰富操作里的量化偏差和二次规划滤波停滞问题，这套屏障函数方法可以迁移到能源系统的安全约束优化。BambooSR 则是把 PandaX-4T 探测器的稀疏光学信号重建，当成连续场超分辨问题来做，用物理感知的隐式神经表示提升暗物质探测精度，类似方法在电网状态估计和稀疏传感重建上也有用武之地。
+优化理论今天有个重磅进展，Adaptive Gradient Descent Breaks the Silver Rate，构造了确定性的自适应步长策略，在光滑凸最小化中达到 O(T 的负五十一分之四十次方) 的收敛率，突破了 Silver Stepsize Schedule 的最优率，这对经济调度、最优潮流这类在线优化算法的设计有直接影响。
+最后扫一眼开源工具。mlflow 是成熟的 AI 工程平台，支持 Agent、大模型和机器学习模型的调试、评估和监控；litellm 是 Rust 核心加 Python SDK 的轻量网关，能统一调用一百多个大模型接口，还带成本追踪和负载均衡；pydantic 的 monty 则是用 Rust 写的安全 Python 沙箱，专门给 AI 生成的代码用，适合做能源系统里 Agent 执行代码的隔离方案。
+今日观察：今天最值得能源交叉研究者留意的信号来自优化理论，自适应梯度下降突破 Silver Rate 的收敛率结果，加上 PhysBarrier-WM 里无除法 KKT 求解器的设计，都在指向能源系统在线优化和安全约束求解的新工具。同时别忘了，数据中心冷却能耗占到百分之四十，AI 自身的能源足迹正在成为 AI4Energy 绕不开的研究对象。而强化学习基础设施和 Nesterov 策略优化的进展，则为能源调度的稳定训练提供了底层支撑。好，今天就聊到这，我们明天见。</description>
+      <itunes:summary>各位听众早上好，今天是 2026 年 12 月 26 日，欢迎收听 AI 行业每日播报。今天咱们先从数据中心聊起，因为 AI 的能耗问题正变得越来越绕不开，然后再看看强化学习、优化理论和几个值得留意的开源工具。
+先说数据中心。IEEE Spectrum 报道了一个挺有意思的方向，用微流控技术给数据中心降温。为什么值得聊？因为冷却现在已经占到数据中心总能耗的百分之四十，AI 负载把处理器热负荷推得越来越高，冷却成了实打实的能源瓶颈。另一边，Google 开发者博客详细讲了他们怎么用 Agent Development Kit 和 Model Context Protocol 搭一个数据中心供应链的 AI 平台。这套 Agent 架构其实不只管供应链，能源和算力基础设施的调度都能借鉴。
+接着看强化学习这边。腾讯云和 MiniMax 合作，完成了二十多项沙箱优化，给大模型强化学习训练提了速，这类底层基础设施的改进，会直接加快能源调度等强化学习应用的迭代节奏。算法层面，有一篇 Nesterov Policy Optimization 的论文值得关注，它针对的是离线策略训练里异步采样、策略陈旧、训练和推理不匹配这些老问题，对能源调度这类强化学习训练有直接参考价值。还有 RUA-R1，用纯在线强化学习从 Qwen3.8-27B 训练机器人使用 Agent，跨不同模拟器训练来提升泛化能力，这种多环境泛化的思路，对多能源系统联合调度也有启发。
+再往理论和物理约束方向看。PhysBarrier-WM 提出了无除法的多面体控制屏障和结构保持的在线世界模型，核心是一个无除法的 Primal-KKT 求解器，解决接触丰富操作里的量化偏差和二次规划滤波停滞问题，这套屏障函数方法可以迁移到能源系统的安全约束优化。BambooSR 则是把 PandaX-4T 探测器的稀疏光学信号重建，当成连续场超分辨问题来做，用物理感知的隐式神经表示提升暗物质探测精度，类似方法在电网状态估计和稀疏传感重建上也有用武之地。
+优化理论今天有个重磅进展，Adaptive Gradient Descent Breaks the Silver Rate，构造了确定性的自适应步长策略，在光滑凸最小化中达到 O(T 的负五十一分之四十次方) 的收敛率，突破了 Silver Stepsize Schedule 的最优率，这对经济调度、最优潮流这类在线优化算法的设计有直接影响。
+最后扫一眼开源工具。mlflow 是成熟的 AI 工程平台，支持 Agent、大模型和机器学习模型的调试、评估和监控；litellm 是 Rust 核心加 Python SDK 的轻量网关，能统一调用一百多个大模型接口，还带成本追踪和负载均衡；pydantic 的 monty 则是用 Rust 写的安全 Python 沙箱，专门给 AI 生成的代码用，适合做能源系统里 Agent 执行代码的隔离方案。
+今日观察：今天最值得能源交叉研究者留意的信号来自优化理论，自适应梯度下降突破 Silver Rate 的收敛率结果，加上 PhysBarrier-WM 里无除法 KKT 求解器的设计，都在指向能源系统在线优化和安全约束求解的新工具。同时别忘了，数据中心冷却能耗占到百分之四十，AI 自身的能源足迹正在成为 AI4Energy 绕不开的研究对象。而强化学习基础设施和 Nesterov 策略优化的进展，则为能源调度的稳定训练提供了底层支撑。好，今天就聊到这，我们明天见。</itunes:summary>
+      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-26.mp3" length="1411776" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-26.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>03:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-25 周五</title>
       <description>各位听众早上好，今天是 2026 年 12 月 25 日，圣诞节快乐。今天咱们聊点硬核的：AI 算力扩张带来的散热难题，强化学习怎么才能既稳又安全，还有 PDE 算子学习里一个挺有意思的追问。通勤路上，几分钟带您过一遍。
 先说能源和基础设施这块。IEEE Spectrum 今天有篇报道挺扎眼，说数据中心的冷却能耗已经占到总能耗的百分之四十，随着 AI 负载不断推高芯片热负荷，散热瓶颈正在威胁现有基础设施，微流控冷却技术被拿出来讨论。同一天还有一篇讲太阳风暴早期预警系统的架构，关注的是空间天气对电网这类能源基础设施的冲击。这两件事放一起看，其实都在提醒我们，AI 和能源的交叉点，越来越落在能效和安全预警这些硬约束上。
@@ -327,27 +350,6 @@ PDE 这块也有两个亮点。一个提出双交互波动力学方法，兼顾�
       <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-12.mp3</guid>
       <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>03:21</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-11 周五</title>
-      <description>早上好，今天是 2026 年 12 月 11 日，欢迎收听 AI 行业每日播报。今天最值得留意的，是算力和电力之间越绑越紧的关系，另外还有几个方法论上的新进展，稍后我们一个个聊。
-先看汽车和工程仿真这块。Mazda 和 OpenAI 合作，把 AI agent 引入汽车设计流程，用 Astra 来做碰撞部件仿真和空气动力学优化。这件事的意义不只在造车，agent 驱动的工程仿真流程，其实可以迁移到能源装备的设计上，比如风机、叶片、换热器这些需要反复做结构和气动优化的场景。
-顺着这个话题，就不得不说 AI 自己的能耗问题。OpenAI 发了一份新报告，量化了单次查询的资源成本，还特别提到重度用户会明显推高水耗和能耗，但整体水耗和能耗数据，OpenAI 还是没有披露。这块信息对数据中心电力需求预测来说，是很关键的输入。另一边，Aurora 演示了一个挺有意思的模式，他们那座 96 兆瓦的数据中心计划 2027 年初投运，收到电网承压信号时会自动降低算力负载，而不是切到备用电源。也就是说，算力负载本身可以当成需求响应资源来调度，这对电力系统来说是个新变量。
-方法论方面，今天有几个值得记一笔。Sakana AI 开源了 AutoSim，能让编码 agent 直接从数据写出可读的物理仿真器，在 20 个数据集里有 9 个取得最低末步误差，表现优于 ShinkaEvolve 和 DISCO，这种自动发现物理仿真器的思路，可以直接用在能源系统建模上。强化学习这边，Imago 提出用在线 RL 后训练来做组合式文生图，范式可以迁移到新能源场景生成；FlowRDM 则把流模型后训练建模成表示分布匹配，不需要奖励梯度就能用高奖励样本引导更新，这种无梯度优化思路，对储能和调度策略的离线优化很有参考价值。物理建模方向还有 SoPhy 和 RhoVER，前者靠自蒸馏提升视频的物理合理性，后者用等变表示学习预测电子密度，都跟物理约束和场学习有关。
-开源工具方面，MiniMax 开源了 MFlashKV，把 KV Cache 放到 SSD 上，吞吐能匹配全 HBM，扩展到 53.8K tokens 每秒，对边缘能源设备部署长上下文推理是个利好；KTransformers-FineTune 则用 CPU 和 GPU 协同，支持万亿参数 MoE 的本地微调，适合隐私敏感的能源数据场景。
-最后是今日观察。今天和能源直接相关的高质量信号，集中在算力和电力的耦合上，Aurora 的电网响应型数据中心，加上 OpenAI 的能耗披露，都说明 AI 基础设施正在成为电力系统需求侧的重要变量，值得从需求响应和负荷预测的角度去建模。方法论上，AutoSim 的数据驱动自动生成仿真器，和 FlowRDM 的无梯度奖励优化，为能源领域的 PDE 代理建模和调度优化提供了可迁移的新范式。强化学习方向今天还缺少能源场景的直接应用，建议继续跟踪 arXiv 和能源顶刊的交叉投稿。好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>早上好，今天是 2026 年 12 月 11 日，欢迎收听 AI 行业每日播报。今天最值得留意的，是算力和电力之间越绑越紧的关系，另外还有几个方法论上的新进展，稍后我们一个个聊。
-先看汽车和工程仿真这块。Mazda 和 OpenAI 合作，把 AI agent 引入汽车设计流程，用 Astra 来做碰撞部件仿真和空气动力学优化。这件事的意义不只在造车，agent 驱动的工程仿真流程，其实可以迁移到能源装备的设计上，比如风机、叶片、换热器这些需要反复做结构和气动优化的场景。
-顺着这个话题，就不得不说 AI 自己的能耗问题。OpenAI 发了一份新报告，量化了单次查询的资源成本，还特别提到重度用户会明显推高水耗和能耗，但整体水耗和能耗数据，OpenAI 还是没有披露。这块信息对数据中心电力需求预测来说，是很关键的输入。另一边，Aurora 演示了一个挺有意思的模式，他们那座 96 兆瓦的数据中心计划 2027 年初投运，收到电网承压信号时会自动降低算力负载，而不是切到备用电源。也就是说，算力负载本身可以当成需求响应资源来调度，这对电力系统来说是个新变量。
-方法论方面，今天有几个值得记一笔。Sakana AI 开源了 AutoSim，能让编码 agent 直接从数据写出可读的物理仿真器，在 20 个数据集里有 9 个取得最低末步误差，表现优于 ShinkaEvolve 和 DISCO，这种自动发现物理仿真器的思路，可以直接用在能源系统建模上。强化学习这边，Imago 提出用在线 RL 后训练来做组合式文生图，范式可以迁移到新能源场景生成；FlowRDM 则把流模型后训练建模成表示分布匹配，不需要奖励梯度就能用高奖励样本引导更新，这种无梯度优化思路，对储能和调度策略的离线优化很有参考价值。物理建模方向还有 SoPhy 和 RhoVER，前者靠自蒸馏提升视频的物理合理性，后者用等变表示学习预测电子密度，都跟物理约束和场学习有关。
-开源工具方面，MiniMax 开源了 MFlashKV，把 KV Cache 放到 SSD 上，吞吐能匹配全 HBM，扩展到 53.8K tokens 每秒，对边缘能源设备部署长上下文推理是个利好；KTransformers-FineTune 则用 CPU 和 GPU 协同，支持万亿参数 MoE 的本地微调，适合隐私敏感的能源数据场景。
-最后是今日观察。今天和能源直接相关的高质量信号，集中在算力和电力的耦合上，Aurora 的电网响应型数据中心，加上 OpenAI 的能耗披露，都说明 AI 基础设施正在成为电力系统需求侧的重要变量，值得从需求响应和负荷预测的角度去建模。方法论上，AutoSim 的数据驱动自动生成仿真器，和 FlowRDM 的无梯度奖励优化，为能源领域的 PDE 代理建模和调度优化提供了可迁移的新范式。强化学习方向今天还缺少能源场景的直接应用，建议继续跟踪 arXiv 和能源顶刊的交叉投稿。好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-11.mp3" length="1268352" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-11.mp3</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>03:31</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
