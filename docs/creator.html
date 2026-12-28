@@ -36,6 +36,40 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-28">AI 每日简报 · 2026-12-28 周一</span>
+    <button class="cbtn" data-copy="t-2026-12-28">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-28.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-28.mp3" download="2026-12-28.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-28">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-28">AI 每日简报 · 2026-12-28 周一
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+🧠 强化学习前沿 (RL for Energy)
+· Nesterov Policy Optimization：提出 Nesterov Policy Optimization，用于缓解 off-policy RL 训练中（异步 rollout、策略陈旧、训练-推理失配）任务能力与通用能力之间的权衡问题。
+  来源：https://huggingface.co/papers/2612.41057
+
+🔧 凸优化与能源系统
+· Adaptive Gradient Descent Breaks the Silver Rate：构造确定性自适应步长策略，在光滑凸最小化上取得 O(T^{-51/40}) 的 last-iterate 误差，突破 Silver Stepsize Schedule 的 Θ(T^{-s}) 速率。
+  来源：https://huggingface.co/papers/2612.38130
+· Meet Orion: A New Superhuman Optimization Software：SLAI 与 AutoKernel 发布数学优化求解器 Orion，不依赖 LLM，自报在线性问题早期领先两个未具名商业求解器。
+  来源：https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/
+
+💻 开源项目与代码
+· NVIDIA/warp：Python 框架，用于 GPU 加速仿真、机器人与机器学习（今日 +230 star）。
+  来源：https://github.com/NVIDIA/warp
+
+💡 今日观察
+今日资讯几乎全部为通用 AI 新闻与 Agent 工程内容，能源交叉方向信号极弱；唯一值得能源研究者关注的是凸优化理论侧的两条进展——自适应梯度下降突破 Silver 速率、以及非 LLM 路线的高性能优化求解器 Orion，二者均与电力系统经济调度、最优潮流的求解器选型直接相关。建议持续跟踪此类求解器与一阶优化理论进展，它们往往是能源优化模型性能提升的隐性杠杆。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-27">AI 每日简报 · 2026-12-27 周日</span>
     <button class="cbtn" data-copy="t-2026-12-27">📋 复制标题</button>
   </div>
@@ -674,42 +708,6 @@ DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着
 
 💡 今日观察
 今日最明确的 AI4Energy 信号来自 DeepMind 的 CANOS 系列电网拥塞工具，标志着大厂 AI 正从预测层深入到电力系统实时调度控制层。与此同时，OpenAI 能耗披露引发的争议提示：AI 自身电力负荷的核算方法学正成为能源交叉研究的新课题。RL 与凸优化方向今日无直接的能源应用论文，但 AnyTool-Agent 的稀疏奖励策略优化与 Greenlight 的形式化验证思路，均具备向电力系统调度迁移的潜力。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-13">AI 每日简报 · 2026-12-13 周日</span>
-    <button class="cbtn" data-copy="t-2026-12-13">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-13.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-13.mp3" download="2026-12-13.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-13">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-13">AI 每日简报 · 2026-12-13 周日
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· Google DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网拥堵：两个模型面向电网运营商，可在毫秒级时间尺度上重新调度以缓解输电阻塞。
-  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
-· OpenAI 披露 ChatGPT 单次查询能耗中位数 0.33 Wh：在新发布的技术报告与博客中，OpenAI 首次给出单次查询的水耗与能耗数据，但被批评以&quot;芝麻籽&quot;&quot;看电视秒数&quot;等换算方式回避数据中心对社区的实际负荷。
-  来源：https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
-· Karman 获 3.2 亿美元融资，用&quot;SpaceX 式&quot;热泵为数据中心降温：其 HPU 单元可搬运 10 MW 热量，声称可替代五台传统冷水机组并省电 10%。
-  来源：https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
-
-📐 AI4PDE 最新进展
-· Sakana AI 发布 AutoSim：编码智能体从物理数据自动写出可执行仿真器：开源框架让 coding agent 直接从数据生成可读的物理仿真代码，在 20 个数据集中的 9 个上取得最低末步误差，优于 ShinkaEvolve 与 DISCO。
-  来源：https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/
-
-💻 开源项目与代码
-· Cloudflare 开源 Clef 2 决策模型（Apache 2.0）：基于 Qwen4 MoE 骨干，可读文本、JSON 与最多 32 张图像，输出概率而非文本，输入价格 0.24 美元/百万 token，部署于 Workers AI。
-  来源：https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/
-
-💡 今日观察
-今日与 AI4Energy 直接相关的内容极少，唯一明确命中方向的是 DeepMind 的 CANOS 电网拥堵缓解模型，它标志着大厂开始把 AI 决策推向电网实时运行层。另一条值得能源研究者注意的是 OpenAI 首次公开的推理能耗数据——尽管换算方式受质疑，但它为&quot;AI 负荷—电网&quot;耦合建模提供了可引用的基准数字。其余资讯集中于通用大模型与智能体生态，与能源、RL、PDE、凸优化四个方向均无实质关联，故按筛选标准舍弃。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
