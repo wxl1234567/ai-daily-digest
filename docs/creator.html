@@ -36,6 +36,46 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-30">AI 每日简报 · 2026-12-30 周三</span>
+    <button class="cbtn" data-copy="t-2026-12-30">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-30.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-30.mp3" download="2026-12-30.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-30">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-30">AI 每日简报 · 2026-12-30 周三
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· 全球首个通用物理基础模型发布，仿真提速1000倍：该模型打通设计、仿真、制造全闭环，工业仿真迎来 Scaling 新维度。
+  来源：https://www.qbitai.com/2026/12/519952.html
+· Orion：新型数学优化求解器发布：SLAI 与 AutoKernel 推出不依赖 LLM 的优化求解器，自报在线性问题上领先两款未命名商业求解器。
+  来源：https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/
+
+🧠 强化学习前沿 (RL for Energy)
+· CodeWM-RL：用验证器反馈训练小模型编写可执行世界模型：通过强化学习让小型开源模型从随机探索日志中生成可执行环境模拟程序，供规划器使用。
+  来源：https://huggingface.co/papers/2612.44518
+· 连续扩散语言模型的强化学习后训练：提出 reward-weighted denoising 方法，直接对去噪器进行前向过程 RL 训练，无需 critic 或存储轨迹。
+  来源：https://arxiv.org/abs/2612.45930v1
+
+📐 AI4PDE 最新进展
+· 神经流与算子分裂统一解释现代神经网络：通过共同神经流的算子分裂推导出前馈网络、加权残差网络、双算子残差模块和 post-activation ResNet 的层结构。
+  来源：https://arxiv.org/abs/2612.45944v1
+
+💻 开源项目与代码
+· RAGFlow：agent-native 数据库与 RAG 引擎：从检索增强生成引擎演进为上下文基础设施，今日 +280 star。
+  来源：https://github.com/infiniflow/ragflow
+
+💡 今日观察
+今日资讯中 AI4Energy 直接相关内容极少，仅物理基础模型与 Orion 优化求解器两条可间接关联能源仿真与优化求解。值得注意的信号是：RL 后训练方法（扩散模型 RL、世界模型 RL）持续向生成与规划场景渗透，这类方法论进展对能源调度中的基于模型 RL 有潜在迁移价值；同时 AI4PDE 方向出现算子分裂视角的架构理论工作，提示数值 PDE 方法与深度学习架构的交叉仍在深化。建议持续跟踪物理基础模型在能源流体/热传导仿真中的落地验证。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-29">AI 每日简报 · 2026-12-29 周二</span>
     <button class="cbtn" data-copy="t-2026-12-29">📋 复制标题</button>
   </div>
@@ -658,50 +698,6 @@ DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着
 
 💡 今日观察
 今天最值得能源交叉研究者关注的信号是 Google DeepMind 的 CANOS-PST/CANOS-Switch——AI 正从离线预测走向电网实时拥塞控制的毫秒级闭环，这是 AI4Energy 从&quot;预测&quot;迈向&quot;控制&quot;的关键一步。同时，NVIDIA 与 IBM 相继发布表格基础模型，意味着负荷/电价等能源表格数据的建模范式正在被 foundation model 化；而数据驱动安全关键控制（arXiv 25131）为含扰动能源系统的安全性提供了理论保证，值得纳入方法工具箱。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-15">AI 每日简报 · 2026-12-15 周二</span>
-    <button class="cbtn" data-copy="t-2026-12-15">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-15.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-15.mp3" download="2026-12-15.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-15">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-15">AI 每日简报 · 2026-12-15 周二
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网阻塞：Google DeepMind 推出两款面向电网调度的 AI 工具，可在毫秒级时间内协助电网运营商缓解输电阻塞。
-  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
-· Neuralwatt 声称可在不新建电厂的情况下将推理容量翻倍：该公司开发软件，使现有数据中心在不增加电力供应的前提下承载两倍推理负载。
-  来源：https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/
-· Kara 融资 820 万美元，用实验室培育钻石为 AI 芯片散热：芯片散热已成为 AI 基础设施最顽固且昂贵的瓶颈之一，Kara 尝试以钻石材料方案突破。
-  来源：https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
-
-🧠 强化学习前沿 (RL for Energy)
-· SuperSafe：基于约束强化学习的人形机器人全身安全控制：该工作将人形运动跟踪建模为安全约束最优控制问题，通过双层优化联合求解安全跟踪策略与前向不变集作为安全证书。
-  来源：https://arxiv.org/abs/2612.22962v1
-· ArtRL：面向 Agentic RL 的自适应在线任务改写：当训练任务不再提供学习信号时，由编码 Agent 读取 rollout 并改写任务难度，解决长程任务 RL 中的性能平台期问题。
-  来源：https://huggingface.co/papers/2612.21970
-· SENS：通过 OPD 实现需求驱动的 LLM 自进化：利用 RL 后模型副本的 token 级 KL 散度暴露能力缺口，合成针对性问题并通过 on-policy distillation 与 RL 迭代自进化。
-  来源：https://huggingface.co/papers/2612.20551
-
-🔧 凸优化与能源系统
-· 区间上凸 Bandit 的极小极大遗憾：该论文确定了允许凸损失在轮次间变化的一维 bandit 问题的代价，极小极大期望遗憾为 $\sqrt{T\log(2T)}$ 量级。
-  来源：https://arxiv.org/abs/2612.22929v1
-
-💻 开源项目与代码
-· Kronos：金融市场语言的基座模型：一个面向金融时序数据的基座模型开源项目，今日 GitHub Trending +321 star。
-  来源：https://github.com/shiyu-coder/Kronos
-
-💡 今日观察
-今天最值得能源交叉研究者关注的信号是 DeepMind 的 CANOS 系列将 AI 直接嵌入电网阻塞管理的毫秒级决策环路，标志着 AI4Energy 从预测类任务向实时控制类任务的实质性跨越。同时，Neuralwatt 与 Kara 分别从软件调度和材料散热两个方向回应 AI 算力能耗瓶颈，提示&quot;AI 自身的能源效率&quot;正成为独立的研究议题。凸 bandit 理论的新进展则为在线能源定价提供了更紧的遗憾界保证，值得理论-oriented 的研究者跟踪。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
