@@ -36,6 +36,52 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-31">AI 每日简报 · 2026-12-31 周四</span>
+    <button class="cbtn" data-copy="t-2026-12-31">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-31.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-31.mp3" download="2026-12-31.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-31">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-31">AI 每日简报 · 2026-12-31 周四
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+🧠 强化学习前沿 (RL for Energy)
+· Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation：提出特权蒸馏方法，在同一 VLM 家族内用持有额外信息（更高推理预算或仿真器真值）的冻结教师模型，仅通过奖励与优势信号影响学生模型，从而在纯 RL 框架内同时压缩推理链长度与降低训练成本。
+  来源：https://huggingface.co/papers/2612.46308
+· Human-Centered Reinforcement Learning：系统讨论 RL 智能体在医疗、教育、交通、网络安全等中高风险领域部署的关键障碍，强调&quot;行为符合人类直觉预期&quot;是 adoption 的前置条件，并提出以人为中心的 RL 训练框架。
+  来源：https://huggingface.co/papers/2612.43363
+· IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner：针对视频生成模型作为机器人规划器时&quot;生成视频难以落地为可执行动作&quot;的逆动力学难题，提出用逆强化学习替代监督学习/光流深度桥接/随机探索，从生成视频中恢复可执行动作。
+  来源：https://arxiv.org/abs/2612.47745v1
+
+📐 AI4PDE 最新进展
+· PixelWorld: Physically Consistent Video Generation with Pixel Programming：观察到 LLM 不仅能写代码建模场景与物理动力学，还能直接输出 RGB 帧，据此提出用&quot;像素编程&quot;替代&quot;3D 仿真+扩散渲染&quot;解耦管线，以提升视频生成的物理一致性。
+  来源：https://huggingface.co/papers/2612.47147
+· Discovering Efficient Formulas from Code World Models：前沿编码智能体用 Three.js/WebGL2/GLSL 构建单文件交互式 3D 世界并在运行时直接模拟经典、量子与相对论物理定律；当闭式表达式未知或单精度着色器不稳定时，编码模型退化为粗糙数值近似——该工作探索从代码世界模型中自动发现高效闭式公式。
+  来源：https://huggingface.co/papers/2612.47064
+
+🔧 凸优化与能源系统
+· From A to (A | s): State-Conditioned Optimization Algorithm Design with Large Language Models：指出现有 LLM 自动算法设计多搜索&quot;无条件算法 A&quot;而非随优化状态 s 演化的&quot;状态条件算法策略&quot;，提出 Meta² 双层框架协同学习状态条件化优化算法。
+  来源：https://arxiv.org/abs/2612.47763v1
+
+💻 开源项目与代码
+· Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents：Google Cloud 开源代码图 SpannerCG，AI 编码智能体通过 MCP 查询代码图而非搜索文件；官方称可减少最多 50% token 消耗，但外部测试结果不一。
+  来源：https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/
+· infiniflow/ragflow：RAGFlow 从检索增强生成引擎演进为&quot;agent-native 数据库&quot;与上下文基础设施，今日 GitHub Trending +635 star。
+  来源：https://github.com/infiniflow/ragflow
+· opendatalab/MinerU：将 PDF、Office 等复杂文档转为 LLM-ready 的 markdown/JSON，服务 agentic 工作流，今日 +403 star。
+  来源：https://github.com/opendatalab/MinerU
+
+💡 今日观察
+今日资讯几乎全部集中在通用 AI 安全、Agent 工程与机器人学习，**没有一条直接命中 AI4Energy 核心场景**（电力系统、新能源、储能、碳交易），这是本轮简报最值得警惕的信号——能源 AI 的公开信息流在年末显著稀疏。相对最有迁移价值的是 **Meta² 的状态条件化优化算法自动设计**（与能源调度求解器设计直接同构）和 **PixelWorld 的代码化物理仿真**（为 PDE 约束生成提供新思路）；RL 侧则以&quot;降低训练成本&quot;和&quot;人类可解释性&quot;两条主线为主，均可映射到能源调度智能体的落地瓶颈。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-30">AI 每日简报 · 2026-12-30 周三</span>
     <button class="cbtn" data-copy="t-2026-12-30">📋 复制标题</button>
   </div>
@@ -648,56 +694,6 @@ DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着
 
 💡 今日观察
 今天最明确的能源信号来自 Google DeepMind 的 CANOS-PST/CANOS-Switch——毫秒级电网阻塞缓解，显示大厂正把 AI 直接嵌入电网实时运行控制层。同时，表格基础模型（NVIDIA Kumo-Labs、IBM RAD-TFM）密集发布，为负荷、电价等结构化能源数据提供了新的建模范式；而“冻结世界模型中的涌现物理”则提醒我们关注能源仿真模型的可信度问题。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-16">AI 每日简报 · 2026-12-16 周三</span>
-    <button class="cbtn" data-copy="t-2026-12-16">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-16.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-16.mp3" download="2026-12-16.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-16">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-16">AI 每日简报 · 2026-12-16 周三
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· DeepMind 发布 CANOS-PST 与 CANOS-Switch，毫秒级缓解电网拥塞：Google DeepMind 推出两款面向电网调度的工具，可在毫秒级时间内帮助电网运营商缓解输电阻塞问题。
-  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
-· NVIDIA Kumo-Labs 发布表格语言预测模型，将表格上下文学习引入 LLM：NVIDIA 推出面向表格数据的语言预测模型，使 LLM 具备对结构化表格数据的上下文学习能力。
-  来源：https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
-· IBM Research 发布 RAD-TFM：构建鲁棒且领域自适应的表格基础模型：IBM 提出面向领域自适应的表格基础模型方法，提升表格模型在分布偏移下的鲁棒性。
-  来源：https://huggingface.co/blog/ibm-research/rad-tfm
-· 地球观测基础模型的语义分割策略再思考：论文指出将 UPerNet 等大型分层解码器直接接在 EO 基础模型骨干上的常规做法并非总是最优，需重新审视下游适配策略。
-  来源：https://huggingface.co/papers/2612.24482
-
-🧠 强化学习前沿 (RL for Energy)
-· 数据驱动的安全关键控制：加性扰动下的安全性、可行性与稳定性：针对未知非线性控制仿射离散时间系统，论文提出带残差补偿滤波的数据驱动一步预测器，构建鲁棒安全关键控制框架。
-  来源：https://arxiv.org/abs/2612.25131v1
-· 灵巧操作的分层策略学习：现状与未来综述：综述梳理了仿真 RL、示教学习、VLA 与世界动作模型（WAM）在五指灵巧手操作中的进展与未来方向。
-  来源：https://huggingface.co/papers/2612.24999
-
-📐 AI4PDE 最新进展
-· AGX Cave：面向自主重型机械与移动机器人的物理学习框架：基于 AGX Dynamics 与 OpenPLX 构建物理仿真与可配置机器人学习环境，支持耦合动力学、接触与材料变形的仿真。
-  来源：https://huggingface.co/papers/2612.15111
-· PokeBot：用手机和一次&quot;戳&quot;生成物理就绪的数字孪生：通过人手施力戳动配合单手机拍摄，恢复摩擦、质量分布等交互物理属性，生成可用于 real2sim2real 操作的仿真资产。
-  来源：https://arxiv.org/abs/2612.25144v1
-
-🔧 凸优化与能源系统
-· Gemini Decision 2：前沿决策模型：Google DeepMind 发布 Gemini Decision 2，定位为前沿决策模型。
-  来源：https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
-
-💻 开源项目与代码
-· shiyu-coder/Kronos：金融市场的语言基础模型：开源面向金融时序的 foundation model，将市场价格序列建模为&quot;语言&quot;。
-  来源：https://github.com/shiyu-coder/Kronos
-
-💡 今日观察
-今天最值得能源交叉研究者关注的信号是 Google DeepMind 的 CANOS-PST/CANOS-Switch——AI 正从离线预测走向电网实时拥塞控制的毫秒级闭环，这是 AI4Energy 从&quot;预测&quot;迈向&quot;控制&quot;的关键一步。同时，NVIDIA 与 IBM 相继发布表格基础模型，意味着负荷/电价等能源表格数据的建模范式正在被 foundation model 化；而数据驱动安全关键控制（arXiv 25131）为含扰动能源系统的安全性提供了理论保证，值得纳入方法工具箱。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
