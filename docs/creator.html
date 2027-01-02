@@ -36,6 +36,58 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2027-01-02">AI 每日简报 · 2027-01-02 周六</span>
+    <button class="cbtn" data-copy="t-2027-01-02">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2027-01-02.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2027-01-02.mp3" download="2027-01-02.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2027-01-02">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2027-01-02">AI 每日简报 · 2027-01-02 周六
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+⚡ AI4Energy 核心论文与新闻
+· 2026 年 AI 最大的电力博弈：数据中心如何重塑电网：Meta 在路易斯安那州的 AI 数据中心预计年耗电量达新奥尔良市的三倍，当地公用事业公司 Entergy 原计划为其新建三座天然气电厂，但计划遭遇阻力，AI 数据中心的电力需求正成为能源系统规划的核心变量。
+  来源：https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+· 2027 年新科技法规生效：AI 能耗透明度成监管焦点：美国多州新法规于今日生效，其中包含针对 AI 与社交媒体用户的新规则，旨在限制在线心理健康危害、不断上升的能源成本以及未披露的 AI 深度伪造等，部分州要求前沿 AI 模型公司进行透明度披露。
+  来源：https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+· 社会碳成本在确定性气候-经济均衡模型中的重新求解：论文研究在“大气碳存量不得增加”的强制约束下，对 Golosov 等（2014）气候-经济模型进行棕绿扩展，通过求解规划者的 Bellman 方程获得最优碳税路径。
+  来源：https://arxiv.org/abs/2612.51177v1
+· Top Tech 2027：电网感知数据中心与更便宜的 AI 模型：IEEE Spectrum 年度预测指出，2027 年技术活动将围绕维持 AI 热潮（如电网感知型数据中心、更快更便宜的 AI 模型）或应对 AI 滥用（如加州深度伪造法规）展开。
+  来源：https://spectrum.ieee.org/special-reports/top-tech-2027/
+
+🧠 强化学习前沿 (RL for Energy)
+· CMU 潜在空间编程将 MiniMax-H3 在 Physics-IQ 上提升至 64.9%：卡内基梅隆大学研究者提出 Latent Space Programming，一种无需训练的方法，让 LLM 编辑冻结生成模型的潜在表示，在 Physics-IQ Verified 基准上将 MiniMax-H3 从 39.8% 提升至 64.9%。
+  来源：https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/
+
+📐 AI4PDE 最新进展
+· 力引导流匹配解锁多相催化剂发现中的过渡态动力学：研究者提出 CatPass，一个物理在环的生成式框架，基于包含 239,000 条 CI-NEB 路径、覆盖 3,296 个暴露金属间化合物晶面的 CatPass-239k 数据集训练，用于预测多相催化中的活化能垒。
+  来源：https://huggingface.co/papers/2612.48191
+· 高维贝叶斯反演与黑盒模拟器：论文针对水文与地下表征中黑盒模拟器无法提供导数的问题，提出一种方法使基于导数的贝叶斯推断（如 HMC、变分推断）可与黑盒模拟器兼容。
+  来源：https://arxiv.org/abs/2612.51164v1
+· 势能面探索的尺度归一化黎曼描述符度量：论文提出通过对称不变描述符的解析 Jacobian 拉回得到的黎曼度量，并用 Oracle Approximating Shrinkage 闭式正则化，用于势能面上的弛豫、路径优化与鞍点搜索。
+  来源：https://huggingface.co/papers/2612.33914
+
+🔧 凸优化与能源系统
+· 风险感知贝叶斯最优实验设计：CVaR 信息增益：论文提出 CVaR-IG 准则，对信息增益最差的 1-α 比例结果取平均，替代传统期望信息增益（EIG），使实验设计在平均信息量高但存在无信息结果风险时更稳健。
+  来源：https://arxiv.org/abs/2612.51162v1
+
+💻 开源项目与代码
+· pyKMC：自适应动力学蒙特卡洛模块化框架：开源 Python 框架，用于自适应离格动力学蒙特卡洛模拟，事件目录即时构建，不假设晶格或预定义机制，通过 NAUTY 邻居图拓扑分类局部原子环境。
+  来源：https://huggingface.co/papers/2612.36047
+· unsloth：本地训练与运行 LLM 及扩散模型：支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等格式与模型，可在本地高效运行和训练大模型与扩散模型，今日 GitHub Trending +200 star。
+  来源：https://github.com/unslothai/unsloth
+
+💡 今日观察
+今天最值得关注的信号是 AI 数据中心能耗正从技术话题升级为监管与电网规划的核心议题——The Verge 的年度电力博弈报道与多州新法规同日出现，表明 AI4Energy 中“算力-电力协同规划”正在成为政策与工程双重驱动的热点。学术侧，力引导流匹配（CatPass）与风险感知贝叶斯实验设计（CVaR-IG）分别代表了 AI4PDE 与凸优化/决策在能源材料与系统辨识中的方法论推进，值得持续跟踪其后续在电力系统与储能场景的迁移应用。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2027-01-01">AI 每日简报 · 2027-01-01 周五</span>
     <button class="cbtn" data-copy="t-2027-01-01">📋 复制标题</button>
   </div>
@@ -652,50 +704,6 @@
 
 💡 今日观察
 今天最值得能源交叉研究者关注的信号有两个：一是 DeepMind 的 CANOS 系列将 AI 直接嵌入电网毫秒级拥堵缓解，标志着 AI4Energy 从预测类任务向实时控制闭环推进；二是 NVIDIA PhysicsNeMo 持续活跃，配合 PhyState、OctoPhys 等物理约束建模工作，显示 AI4PDE 正在从纯视觉生成向物理一致性动力学建模收敛。此外，Meta 数据中心电力争议与 Gemini Decision 2 的概率输出范式，分别从能源需求侧和不确定性决策侧提示了值得跟进的方向。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-18">AI 每日简报 · 2026-12-18 周五</span>
-    <button class="cbtn" data-copy="t-2026-12-18">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-18.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-18.mp3" download="2026-12-18.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-18">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-18">AI 每日简报 · 2026-12-18 周五
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-⚡ AI4Energy 核心论文与新闻
-· CANOS-PST 与 CANOS-Switch 缓解电网阻塞：DeepMind 发布两项面向电网调度的工具，可在毫秒级时间内帮助电网运营商缓解输电阻塞。
-  来源：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
-· Co-Design Games：多主体工程系统的博弈式协同设计：论文将 co-design 理论扩展为博弈模型，刻画交通网络、电力系统、港口和数据中心等多主体各自追求目标时的策略互动。
-  来源：https://arxiv.org/abs/2612.27225v1
-· Digital World Models：学习基础设施物理规律的世界模型：提出 Digital World Models，学习云基础设施的物理规律，用于预测系统故障而非事后被动检测。
-  来源：https://huggingface.co/papers/2612.26213
-
-🧠 强化学习前沿 (RL for Energy)
-· Implicit Neural Tokenizers 用 RL 端到端训练分词器：提出 INTs 作为子词分词器的神经代理，通过语言建模损失的强化学习实现分词器与模型的端到端联合训练。
-  来源：https://huggingface.co/papers/2612.26601
-
-🔧 凸优化与能源系统
-· Gemini Decision 2：输出概率而非文本的前沿决策模型：Google 发布多模态决策模型，直接返回各选项的概率分布，在 Artificial Analysis Decision Index 上得分 79，输入成本 $0.10/1M tokens。
-  来源：https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
-· NVIDIA Nemotron 3.5 Decision：面向 AI Agent 的开源 8B 决策模型：单次前向传播即可为每个选项返回概率，Decision Index 得分 66，权重开放。
-  来源：https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/
-
-💻 开源项目与代码
-· OpenAI Plugins 开源仓库登顶 GitHub Trending：OpenAI 官方插件仓库单日新增 1,248 star，为 Agent 工具生态提供标准化插件接口。
-  来源：https://github.com/openai/plugins
-· Arm 与 Anthropic 推动机器人/工业 AI Agent 统一标准 MHS：Model Hardware Standard 扩展至机器人与工业自动化，AI Agent 可跨厂商发现并控制设备，AWS、Infineon、Universal Robots 已参与测试，计划 2027 上半年开源。
-  来源：https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/
-
-💡 今日观察
-DeepMind 的 CANOS 系列将 AI 直接嵌入电网实时阻塞管理，标志着 AI4Energy 从预测类任务向毫秒级控制决策的纵深推进；与此同时，Gemini Decision 2 与 Nemotron 3.5 Decision 代表的&quot;概率输出决策模型&quot;范式，为能源系统随机优化提供了新的建模范式。Arm 与 Anthropic 推动的 MHS 跨厂商设备标准，则可能重塑能源物联网与工业自动化的 Agent 部署方式。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
